@@ -1,6 +1,10 @@
 const HOST = 'football-live-stream-api.p.rapidapi.com';
 const CACHE_KEY = 'matches:v1';
 const WIB = 'Asia/Jakarta';
+// Budget: 22 scheduled match-list calls + 25 unique link calls + 3 admin
+// refreshes = 50 upstream requests per key on a normal day.
+const DAILY_LINK_REQUEST_LIMIT = 25;
+const DAILY_MANUAL_REFRESH_LIMIT = 3;
 
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status,
@@ -72,6 +76,49 @@ export async function readMatches(env) {
   return cached || { matches: [], updatedAt: null };
 }
 
+async function resolveMatchLink(env, matchId) {
+  if (!/^[a-zA-Z0-9_-]{1,100}$/.test(matchId)) {
+    return json({ error: 'Invalid match ID' }, 400);
+  }
+
+  const linkCacheKey = `match-link:v1:${matchId}`;
+  const cached = await env.FOOTBALL_CACHE.get(linkCacheKey, 'json');
+  if (cached?.url) return json(cached);
+
+  const keys = getKeys(env);
+  if (!keys.length) return json({ error: 'RAPIDAPI_KEY belum dikonfigurasi' }, 503);
+
+  const now = new Date();
+  const parts = wibDateParts(now);
+  const dayKey = `match-link-count:${parts.year}${parts.month}${parts.day}`;
+  const used = Number(await env.FOOTBALL_CACHE.get(dayKey) || 0);
+  if (used >= DAILY_LINK_REQUEST_LIMIT) {
+    return json({ error: 'Batas harian pencarian link pertandingan tercapai' }, 429);
+  }
+
+  // Reserve before the upstream call so concurrent visitors cannot fan out
+  // unbounded RapidAPI requests for different match links.
+  await env.FOOTBALL_CACHE.put(dayKey, String(used + 1), { expirationTtl: 172800 });
+
+  for (const key of keys) {
+    const response = await fetch(`https://${HOST}/link/${encodeURIComponent(matchId)}`, {
+      headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
+    });
+    if (response.status === 429) continue;
+    if (!response.ok) return json({ error: `RapidAPI HTTP ${response.status}` }, response.status === 404 ? 404 : 502);
+    const payload = await response.json();
+    const streamUrl = payload?.url || payload?.result?.url;
+    if (typeof streamUrl !== 'string' || !/^https:\/\//i.test(streamUrl)) {
+      return json({ error: 'RapidAPI tidak mengembalikan URL stream yang valid' }, 502);
+    }
+
+    const link = { url: streamUrl, updatedAt: updatedAtWib(now) };
+    await env.FOOTBALL_CACHE.put(linkCacheKey, JSON.stringify(link), { expirationTtl: 300 });
+    return json(link);
+  }
+  return json({ error: 'Semua key RapidAPI terkena HTTP 429' }, 429);
+}
+
 export async function refreshMatches(env) {
   if (!env.FOOTBALL_CACHE) throw new Error('FOOTBALL_CACHE KV binding belum dikonfigurasi');
   const keys = getKeys(env);
@@ -102,10 +149,21 @@ export async function handleFootballRequest(request, env) {
   const url = new URL(request.url);
   if (request.method === 'OPTIONS') return json({ ok: true });
   if (url.pathname === '/api/matches' && request.method === 'GET') return json(await readMatches(env));
+  const linkMatch = url.pathname.match(/^\/api\/football\/link\/([^/]+)$/);
+  if (linkMatch && request.method === 'GET') {
+    return resolveMatchLink(env, decodeURIComponent(linkMatch[1]));
+  }
   if (url.pathname === '/api/refresh' && request.method === 'POST') {
     const expected = env.ADMIN_REFRESH_TOKEN;
     if (!expected || request.headers.get('X-Admin-Token') !== expected) return json({ error: 'Unauthorized' }, 401);
-    try { return json(await refreshMatches(env)); }
+    try {
+      const p = wibDateParts();
+      const counterKey = `manual-refresh-count:${p.year}${p.month}${p.day}`;
+      const used = Number(await env.FOOTBALL_CACHE.get(counterKey) || 0);
+      if (used >= DAILY_MANUAL_REFRESH_LIMIT) return json({ error: 'Batas refresh admin hari ini tercapai' }, 429);
+      await env.FOOTBALL_CACHE.put(counterKey, String(used + 1), { expirationTtl: 172800 });
+      return json(await refreshMatches(env));
+    }
     catch (error) { return json({ error: error.message, ...(await readMatches(env)) }, 502); }
   }
   return null;

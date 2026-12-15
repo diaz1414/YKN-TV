@@ -18,6 +18,7 @@ import type { StreamServer } from '../services/streamService';
 import { formatMatchTimeForUserZone, parseJadwalDate } from '../utils/indonesiaTime';
 import { PUBLIC_LIVE_CHAT_ENABLED, SHOW_VIEWER_COUNT } from '../config/features';
 import { formatBracketText } from '../utils/textFormatter';
+import { getRapidApiMatches, getRapidApiStreamLink } from '../services/matchService';
 
 const isIOSDevice = (): boolean => {
   if (typeof navigator === 'undefined') return false;
@@ -577,7 +578,37 @@ const ChannelDetail = () => {
         const allStreams = [...list.matches, ...list.sportsTv, ...list.liveTv];
 
         if (id) {
-          const foundStream = findStreamByIdInList(id, allStreams);
+          let foundStream = findStreamByIdInList(id, allStreams);
+
+          // RapidAPI match IDs are not in the legacy local stream catalog.
+          // Resolve their playback URL through the Cloudflare Worker on demand.
+          if (!foundStream) {
+            const rapidMatchId = id.slice(id.lastIndexOf('-') + 1);
+            try {
+              const rapidMatches = await getRapidApiMatches();
+              const rapidMatch = rapidMatches?.find((match) => match.id === rapidMatchId);
+              if (rapidMatch) {
+                const streamUrl = await getRapidApiStreamLink(rapidMatch.id);
+                foundStream = {
+                  id: rapidMatch.id,
+                  name: `${rapidMatch.homeTeam.name} vs ${rapidMatch.awayTeam.name}`,
+                  logo: rapidMatch.league.logo,
+                  isChannel: false,
+                  player1: rapidMatch.homeTeam.name,
+                  player2: rapidMatch.awayTeam.name,
+                  jadwal_event: rapidMatch.date,
+                  servers: [{
+                    name: 'Siaran RapidAPI',
+                    url: streamUrl,
+                    type: streamUrl.toLowerCase().includes('.m3u8') ? 'hls' : 'direct',
+                  }],
+                };
+              }
+            } catch (error) {
+              console.error('[ChannelDetail] Gagal membuka siaran RapidAPI:', error);
+            }
+          }
+
           setStream(foundStream || null);
         }
 

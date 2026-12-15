@@ -19,6 +19,6 @@ Fitur jadwal utama berada di `football-api.js` dan terhubung dari `worker.js`. `
 
 Header refresh manual: `X-Admin-Token: <ADMIN_REFRESH_TOKEN>` pada `POST /api/refresh`.
 
-Cron berjalan tiap 15 menit sebagai pemeriksa jadwal, tetapi hanya memanggil `GET /all-match` pada slot yang lolos aturan WIB. Endpoint ini mengembalikan pertandingan live dan upcoming dalam satu respons, jadi normalnya sekitar 22 request/hari (1 request per siklus). Periode 04:00–05:59 dilewati. Jika refresh gagal/429, nilai KV lama tidak disentuh.
+Cron berjalan tiap 15 menit sebagai pemeriksa jadwal, tetapi hanya memanggil `GET /all-match` pada slot yang lolos aturan WIB. Endpoint ini mengembalikan pertandingan live dan upcoming dalam satu respons, jadi normalnya 22 request/hari. Maksimal ada 25 request unik untuk link siaran (hasilnya di-cache 5 menit) dan 3 refresh admin, sehingga anggaran rencana total 50 request/hari. Periode 04:00–05:59 dilewati. Jika refresh jadwal gagal/429, nilai KV lama tidak disentuh.
 
 Host yang dipakai adalah `football-live-stream-api.p.rapidapi.com`. Mapper membaca objek `result` dan field seperti `home_name`, `away_name`, `home_flag`, `away_flag`, `kickoff`, `status`, dan `score`. Periksa dokumentasi provider jika format respons berubah.

@@ -66,6 +66,18 @@ export const getRapidApiMatches = async (): Promise<Match[] | null> => {
   return payload.matches;
 };
 
+/** Resolve a RapidAPI match's watch URL through the secret-protected Worker. */
+export const getRapidApiStreamLink = async (matchId: string): Promise<string> => {
+  const response = await fetch(`${FOOTBALL_WORKER_URL}/football/link/${encodeURIComponent(matchId)}`, {
+    headers: { Accept: 'application/json' },
+  });
+  const payload = await response.json() as { url?: string; error?: string };
+  if (!response.ok || !payload.url) {
+    throw new Error(payload.error || `Football Worker link error HTTP ${response.status}`);
+  }
+  return payload.url;
+};
+
 export const getRawEventsUrl = () => {
   const bucket = Math.floor(Date.now() / RAW_EVENTS_CACHE_BUST_MS);
   return `${RAW_EVENTS_URL}?t=${bucket}`;
