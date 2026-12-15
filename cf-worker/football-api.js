@@ -1,4 +1,4 @@
-const HOST = 'football-live-streaming-api.p.rapidapi.com';
+const HOST = 'football-live-stream-api.p.rapidapi.com';
 const CACHE_KEY = 'matches:v1';
 const WIB = 'Asia/Jakarta';
 
@@ -33,15 +33,15 @@ function updatedAtWib(date = new Date()) {
 // Normalize to the Match shape already consumed by MatchCard.
 function rowsOf(payload) {
   if (Array.isArray(payload)) return payload;
-  for (const key of ['matches', 'data', 'results', 'response']) if (Array.isArray(payload?.[key])) return payload[key];
+  for (const key of ['result', 'matches', 'data', 'results', 'response']) if (Array.isArray(payload?.[key])) return payload[key];
   return [];
 }
 
 function normalize(row, index, fallbackStatus) {
   const home = row.homeTeam || row.home_team || row.home || row.team1 || {};
   const away = row.awayTeam || row.away_team || row.away || row.team2 || {};
-  const homeName = typeof home === 'string' ? home : home.name || home.name_en || row.home_team_name || 'TBD';
-  const awayName = typeof away === 'string' ? away : away.name || away.name_en || row.away_team_name || 'TBD';
+  const homeName = typeof home === 'string' ? home : home.name || home.name_en || row.home_name || row.home_team_name || 'TBD';
+  const awayName = typeof away === 'string' ? away : away.name || away.name_en || row.away_name || row.away_team_name || 'TBD';
   const league = row.league || row.competition || {};
   const rawStatus = String(row.status || row.match_status || fallbackStatus).toLowerCase();
   const status = /live|in.?play|playing/.test(rawStatus) ? 'live' : /finish|ended|full.?time|ft/.test(rawStatus) ? 'finished' : 'upcoming';
@@ -57,8 +57,8 @@ function normalize(row, index, fallbackStatus) {
     : String(rawTime);
   return {
     id: String(row.id || row.match_id || row.match_id_external || `${rawTime}-${homeName}-${awayName}-${index}`),
-    homeTeam: { name: homeName, logo: (typeof home === 'object' && (home.logo || home.image)) || row.home_team_logo || row.home_logo || '' },
-    awayTeam: { name: awayName, logo: (typeof away === 'object' && (away.logo || away.image)) || row.away_team_logo || row.away_logo || '' },
+    homeTeam: { name: homeName, logo: (typeof home === 'object' && (home.logo || home.image)) || row.home_flag || row.home_team_logo || row.home_logo || '' },
+    awayTeam: { name: awayName, logo: (typeof away === 'object' && (away.logo || away.image)) || row.away_flag || row.away_team_logo || row.away_logo || '' },
     league: { name: typeof league === 'string' ? league : league.name || row.league_name || 'Football', logo: league.logo || row.league_logo || '' },
     time: kickoffLabel,
     date, status,
@@ -77,28 +77,21 @@ export async function refreshMatches(env) {
   const keys = getKeys(env);
   if (!keys.length) throw new Error('RAPIDAPI_KEY atau RAPIDAPI_KEYS belum dikonfigurasi');
   const now = new Date();
-  const p = wibDateParts(now);
-  const date = `${p.day}${p.month}${p.year}`;
-  // Date filter returns that day's fixtures with each match's current status,
-  // so a separate live request is unnecessary. Cap at two pages to keep the
-  // worst-case schedule below 50 calls/day (22 sync slots × 2 pages = 44).
-  const fetchPage = async (page) => {
-    for (const key of keys) {
-      const response = await fetch(`https://${HOST}/matches?date=${date}&page=${page}`, {
-        headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
-      });
-      if (response.status === 429) continue;
-      if (!response.ok) throw new Error(`RapidAPI HTTP ${response.status}`);
-      return response.json();
-    }
-    throw new Error('Semua key RapidAPI terkena HTTP 429');
-  };
-
-  const firstPage = await fetchPage(1);
-  const rows = rowsOf(firstPage);
-  if (Number(firstPage?.pagination?.totalPages) > 1) {
-    rows.push(...rowsOf(await fetchPage(2)));
+  // This API's /all-match endpoint returns the current live and upcoming
+  // matches in one call, so the scheduled refresh costs one RapidAPI request.
+  let result;
+  for (const key of keys) {
+    const response = await fetch(`https://${HOST}/all-match`, {
+      headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
+    });
+    if (response.status === 429) continue;
+    if (!response.ok) throw new Error(`RapidAPI HTTP ${response.status}`);
+    result = await response.json();
+    break;
   }
+  if (result === undefined) throw new Error('Semua key RapidAPI terkena HTTP 429');
+
+  const rows = rowsOf(result);
   const matches = rows.map((row, i) => normalize(row, i, 'upcoming'));
   const payload = { matches, updatedAt: updatedAtWib(now), source: 'rapidapi' };
   await env.FOOTBALL_CACHE.put(CACHE_KEY, JSON.stringify(payload));
