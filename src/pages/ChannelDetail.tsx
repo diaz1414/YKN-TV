@@ -18,7 +18,7 @@ import type { StreamServer } from '../services/streamService';
 import { formatMatchTimeForUserZone, parseJadwalDate } from '../utils/indonesiaTime';
 import { PUBLIC_LIVE_CHAT_ENABLED, SHOW_VIEWER_COUNT } from '../config/features';
 import { formatBracketText } from '../utils/textFormatter';
-import { getRapidApiMatches, getRapidApiStreamLink } from '../services/matchService';
+import { getRapidApiMatches, getRapidApiStreamLinks } from '../services/matchService';
 
 const isIOSDevice = (): boolean => {
   if (typeof navigator === 'undefined') return false;
@@ -588,7 +588,7 @@ const ChannelDetail = () => {
               const rapidMatches = await getRapidApiMatches();
               const rapidMatch = rapidMatches?.find((match) => match.id === rapidMatchId);
               if (rapidMatch) {
-                const streamUrl = await getRapidApiStreamLink(rapidMatch.id);
+                const streamLinks = await getRapidApiStreamLinks(rapidMatch.id);
                 foundStream = {
                   id: rapidMatch.id,
                   name: `${rapidMatch.homeTeam.name} vs ${rapidMatch.awayTeam.name}`,
@@ -597,11 +597,7 @@ const ChannelDetail = () => {
                   player1: rapidMatch.homeTeam.name,
                   player2: rapidMatch.awayTeam.name,
                   jadwal_event: rapidMatch.date,
-                  servers: [{
-                    name: 'Siaran RapidAPI',
-                    url: streamUrl,
-                    type: streamUrl.toLowerCase().includes('.m3u8') ? 'hls' : 'direct',
-                  }],
+                  servers: streamLinks,
                 };
               }
             } catch (error) {

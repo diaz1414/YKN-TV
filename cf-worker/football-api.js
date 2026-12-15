@@ -108,12 +108,33 @@ async function resolveMatchLink(env, matchId) {
     if (response.status === 429) continue;
     if (!response.ok) return json({ error: `RapidAPI HTTP ${response.status}` }, response.status === 404 ? 404 : 502);
     const payload = await response.json();
-    const streamUrl = payload?.url || payload?.result?.url;
-    if (typeof streamUrl !== 'string' || !/^https:\/\//i.test(streamUrl)) {
+    const rawLinks = [
+      payload?.url,
+      payload?.result?.url,
+      ...(Array.isArray(payload?.links) ? payload.links.map((link) => link?.url) : []),
+    ].filter((url) => typeof url === 'string' && /^https:\/\//i.test(url));
+    const links = rawLinks.map((rawUrl, index) => {
+      let streamUrl = rawUrl;
+      try {
+        const outerUrl = new URL(rawUrl);
+        const embeddedUrl = outerUrl.searchParams.get('url');
+        // The provider may wrap the HLS media URL in its hosted player page.
+        if (embeddedUrl && /\.m3u8(?:$|\?)/i.test(embeddedUrl)) streamUrl = embeddedUrl;
+      } catch {
+        // Keep the provider URL; the client will report playback failure if invalid.
+      }
+      const source = Array.isArray(payload?.links) ? payload.links[index] : undefined;
+      return {
+        name: source?.liveId ? `Siaran ${source.liveId}` : `Server ${index + 1}`,
+        url: streamUrl,
+        type: streamUrl.toLowerCase().includes('.m3u8') ? 'hls' : 'direct',
+      };
+    });
+    if (!links.length) {
       return json({ error: 'RapidAPI tidak mengembalikan URL stream yang valid' }, 502);
     }
 
-    const link = { url: streamUrl, updatedAt: updatedAtWib(now) };
+    const link = { links, updatedAt: updatedAtWib(now) };
     await env.FOOTBALL_CACHE.put(linkCacheKey, JSON.stringify(link), { expirationTtl: 300 });
     return json(link);
   }
