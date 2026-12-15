@@ -15,6 +15,7 @@ interface MatchCardProps {
 const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
   const isLive = match.status === 'live';
   const isFinished = match.status === 'finished';
+  const kickoffTimeLabel = (match.time || '--:--').replace(/^(\d{1,2})[:.](\d{2})(?::\d{2})?$/, '$1:$2');
   const kickoffDateLabel = (() => {
     if (!match.date) return '';
     const kickoff = new Date(match.date);
@@ -266,7 +267,7 @@ const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
                   Mulai Jam
                 </span>
                 <span className="text-xs md:text-sm font-black text-white tabular-nums tracking-wider">
-                  {match.time || '--:--'} <span className="text-[9px] text-zinc-400 font-bold">WIB</span>
+                  {kickoffTimeLabel} <span className="text-[9px] text-zinc-400 font-bold">WIB</span>
                 </span>
                 {kickoffDateLabel && (
                   <span className="text-[8px] font-bold text-zinc-400 tabular-nums">
@@ -309,7 +310,7 @@ const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
                 ? (timeLeftStr ? `Siap Tayang (${timeLeftStr})` : 'Siap Tayang')
                 : isFinished
                   ? (isGracePeriod ? 'Tonton Siaran' : 'Pertandingan Selesai')
-                  : (timeLeftStr ? `Buka Siaran (${timeLeftStr})` : `Mulai Jam ${match.time || ''} WIB`)}
+                  : (timeLeftStr ? `Buka Siaran (${timeLeftStr})` : `Mulai Jam ${kickoffTimeLabel} WIB`)}
             </span>
           )}
         </div>
