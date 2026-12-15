@@ -51,14 +51,15 @@ function normalize(row, index, fallbackStatus) {
   const status = /live|in.?play|playing/.test(rawStatus) ? 'live' : /finish|ended|full.?time|ft/.test(rawStatus) ? 'finished' : 'upcoming';
   const score = row.score || row.result || (row.goals ? `${row.goals.home ?? ''} - ${row.goals.away ?? ''}` : undefined)
     || (row.homeTeamScore != null || row.awayTeamScore != null ? `${row.homeTeamScore ?? 0} - ${row.awayTeamScore ?? 0}` : undefined);
-  const rawTime = row.time || row.kickoff || row.start_time || row.match_time || row.date || '';
+  // Prefer a full timestamp; `time` may contain only HH:mm:ss and loses date.
+  const rawTime = row.kickoff || row.match_time || row.start_time || row.date || row.time || '';
   const timestamp = /^\d{9,13}$/.test(String(rawTime))
     ? new Date(Number(rawTime) * (String(rawTime).length === 10 ? 1000 : 1))
     : new Date(rawTime);
   const date = rawTime && !Number.isNaN(timestamp.getTime()) ? timestamp.toISOString() : String(rawTime);
   const kickoffLabel = rawTime && !Number.isNaN(timestamp.getTime())
     ? new Intl.DateTimeFormat('id-ID', { timeZone: WIB, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(timestamp)
-    : String(rawTime);
+    : String(rawTime).replace(/^(\d{1,2}:\d{2}):\d{2}$/, '$1');
   return {
     id: String(row.id || row.match_id || row.match_id_external || `${rawTime}-${homeName}-${awayName}-${index}`),
     homeTeam: { name: homeName, logo: (typeof home === 'object' && (home.logo || home.image)) || row.home_flag || row.home_team_logo || row.home_logo || '' },

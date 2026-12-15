@@ -15,6 +15,14 @@ interface MatchCardProps {
 const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
   const isLive = match.status === 'live';
   const isFinished = match.status === 'finished';
+  const kickoffDateLabel = (() => {
+    if (!match.date) return '';
+    const kickoff = new Date(match.date);
+    if (Number.isNaN(kickoff.getTime())) return '';
+    return new Intl.DateTimeFormat('id-ID', {
+      weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta',
+    }).format(kickoff);
+  })();
 
   const [timeLeftStr, setTimeLeftStr] = useState<string>('');
   const [isStartingSoon, setIsStartingSoon] = useState(false);
@@ -260,6 +268,11 @@ const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
                 <span className="text-xs md:text-sm font-black text-white tabular-nums tracking-wider">
                   {match.time || '--:--'} <span className="text-[9px] text-zinc-400 font-bold">WIB</span>
                 </span>
+                {kickoffDateLabel && (
+                  <span className="text-[8px] font-bold text-zinc-400 tabular-nums">
+                    {kickoffDateLabel}
+                  </span>
+                )}
               </div>
               <span className="text-[8px] font-black text-zinc-600 uppercase tracking-widest select-none mt-0.5">VS</span>
             </div>
