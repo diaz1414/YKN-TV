@@ -80,20 +80,26 @@ export async function refreshMatches(env) {
   const p = wibDateParts(now);
   const date = `${p.day}${p.month}${p.year}`;
   // Date filter returns that day's fixtures with each match's current status,
-  // so one request replaces separate live + date requests on every cycle.
-  let result;
-  for (const key of keys) {
-    const response = await fetch(`https://${HOST}/matches?date=${date}&page=1`, {
-      headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
-    });
-    if (response.status === 429) continue;
-    if (!response.ok) throw new Error(`RapidAPI HTTP ${response.status}`);
-    result = await response.json();
-    break;
-  }
-  if (result === undefined) throw new Error('Semua key RapidAPI terkena HTTP 429');
+  // so a separate live request is unnecessary. Cap at two pages to keep the
+  // worst-case schedule below 50 calls/day (22 sync slots × 2 pages = 44).
+  const fetchPage = async (page) => {
+    for (const key of keys) {
+      const response = await fetch(`https://${HOST}/matches?date=${date}&page=${page}`, {
+        headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
+      });
+      if (response.status === 429) continue;
+      if (!response.ok) throw new Error(`RapidAPI HTTP ${response.status}`);
+      return response.json();
+    }
+    throw new Error('Semua key RapidAPI terkena HTTP 429');
+  };
 
-  const matches = rowsOf(result).map((row, i) => normalize(row, i, 'upcoming'));
+  const firstPage = await fetchPage(1);
+  const rows = rowsOf(firstPage);
+  if (Number(firstPage?.pagination?.totalPages) > 1) {
+    rows.push(...rowsOf(await fetchPage(2)));
+  }
+  const matches = rows.map((row, i) => normalize(row, i, 'upcoming'));
   const payload = { matches, updatedAt: updatedAtWib(now), source: 'rapidapi' };
   await env.FOOTBALL_CACHE.put(CACHE_KEY, JSON.stringify(payload));
   return payload;
