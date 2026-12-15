@@ -52,6 +52,19 @@ const getFlagByName = (name: string): string => {
 const RAW_EVENTS_URL = 'https://raw.githubusercontent.com/movietrailersxxi-pixel/duktek2/main/assets/tv-events.dat';
 const RAW_EVENTS_CACHE_BUST_MS = 5000;
 export const MATCH_SCHEDULE_REFRESH_MS = 5000;
+const FOOTBALL_WORKER_URL = import.meta.env.VITE_FOOTBALL_API_URL || '/api';
+let rapidCache: { at: number; matches: Match[] } | null = null;
+
+/** Read Cloudflare KV through the Worker (the browser never contacts RapidAPI). */
+export const getRapidApiMatches = async (): Promise<Match[] | null> => {
+  if (rapidCache && Date.now() - rapidCache.at < 60_000) return rapidCache.matches;
+  const response = await fetch(`${FOOTBALL_WORKER_URL}/matches`, { headers: { Accept: 'application/json' } });
+  if (!response.ok) throw new Error(`Football Worker returned HTTP ${response.status}`);
+  const payload = await response.json() as { matches?: Match[] };
+  if (!Array.isArray(payload.matches) || payload.matches.length === 0) return null;
+  rapidCache = { at: Date.now(), matches: payload.matches };
+  return payload.matches;
+};
 
 export const getRawEventsUrl = () => {
   const bucket = Math.floor(Date.now() / RAW_EVENTS_CACHE_BUST_MS);

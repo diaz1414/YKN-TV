@@ -1,3 +1,5 @@
+import { handleFootballRequest, scheduledFootball } from './football-api.js';
+
 /**
  * YKN TV - Cloudflare Worker Streaming Proxy
  *
@@ -34,6 +36,8 @@ const toProxyPath = (absoluteUrl, workerBaseUrl) => {
 
 export default {
   async fetch(request, env, ctx) {
+    const footballResponse = await handleFootballRequest(request, env);
+    if (footballResponse) return footballResponse;
     // CORS preflight
     if (request.method === 'OPTIONS') {
       return new Response(null, { status: 200, headers: CORS_HEADERS });
@@ -310,5 +314,8 @@ export default {
       status:  upstream.status,
       headers: resHeaders,
     });
+  },
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(scheduledFootball(event, env));
   },
 };

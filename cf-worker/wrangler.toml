@@ -1,7 +1,13 @@
 name = "ykn-proxy"
 main = "worker.js"
 compatibility_date = "2024-09-23"
+workers_dev = true
+kv_namespaces = [
+  { binding = "FOOTBALL_CACHE", id = "7d3d4cc7ff3e4a94880a611a8e5fe60f" }
+]
+triggers = { crons = ["*/15 * * * *"] }
 routes = [
+  { pattern = "tv.ykn.my.id/api/*", zone_name = "ykn.my.id" },
   { pattern = "tv.ykn.my.id/api/proxy/*", zone_name = "ykn.my.id" }
 ]
 

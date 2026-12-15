@@ -17,7 +17,7 @@ import { GiShuttlecock, GiCricket } from 'react-icons/gi';
 import { IoTennisball } from 'react-icons/io5';
 import { motion } from 'framer-motion';
 import MatchCard from './MatchCard';
-import { getTodayMatches, MATCH_SCHEDULE_REFRESH_MS, type Match } from '../services/matchService';
+import { getRapidApiMatches, getTodayMatches, MATCH_SCHEDULE_REFRESH_MS, type Match } from '../services/matchService';
 import { getXoilacMatches, XOILAC_SPORTS, type XoilacSport } from '../services/xoilacService';
 import { slugify } from '../services/streamService';
 
@@ -80,7 +80,13 @@ const MatchSchedule = ({ viewerCounts = {} }: { viewerCounts?: Record<string, nu
   const fetchMain = async (silent = false) => {
     if (!silent) setLoading(true);
     try {
-      const data = await getTodayMatches(true);
+      let data: Match[];
+      try {
+        data = (await getRapidApiMatches()) || await getTodayMatches(true);
+      } catch {
+        // Keep the existing schedule usable before the Worker/KV is configured.
+        data = await getTodayMatches(true);
+      }
       const sig = JSON.stringify(data);
       if (sig !== lastMainSig.current) {
         lastMainSig.current = sig;
