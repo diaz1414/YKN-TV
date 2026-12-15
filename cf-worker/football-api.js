@@ -79,30 +79,22 @@ export async function refreshMatches(env) {
   const now = new Date();
   const p = wibDateParts(now);
   const date = `${p.day}${p.month}${p.year}`;
-  const paths = ['/matches?status=live&page=1', `/matches?date=${date}&page=1`];
-  const results = [];
-
-  // Per endpoint: try each key after 429; other failures stop that endpoint.
-  for (const path of paths) {
-    let result;
-    for (const key of keys) {
-      const response = await fetch(`https://${HOST}${path}`, {
-        headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
-      });
-      if (response.status === 429) continue;
-      if (!response.ok) throw new Error(`RapidAPI HTTP ${response.status}`);
-      result = await response.json();
-      break;
-    }
-    if (result === undefined) throw new Error('Semua key RapidAPI terkena HTTP 429');
-    results.push(result);
+  // Date filter returns that day's fixtures with each match's current status,
+  // so one request replaces separate live + date requests on every cycle.
+  let result;
+  for (const key of keys) {
+    const response = await fetch(`https://${HOST}/matches?date=${date}&page=1`, {
+      headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': HOST },
+    });
+    if (response.status === 429) continue;
+    if (!response.ok) throw new Error(`RapidAPI HTTP ${response.status}`);
+    result = await response.json();
+    break;
   }
+  if (result === undefined) throw new Error('Semua key RapidAPI terkena HTTP 429');
 
-  const live = rowsOf(results[0]).map((row, i) => normalize(row, i, 'live'));
-  const today = rowsOf(results[1]).map((row, i) => normalize(row, i, 'upcoming'));
-  const byId = new Map();
-  for (const match of [...today, ...live]) byId.set(match.id, match);
-  const payload = { matches: [...byId.values()], updatedAt: updatedAtWib(now), source: 'rapidapi' };
+  const matches = rowsOf(result).map((row, i) => normalize(row, i, 'upcoming'));
+  const payload = { matches, updatedAt: updatedAtWib(now), source: 'rapidapi' };
   await env.FOOTBALL_CACHE.put(CACHE_KEY, JSON.stringify(payload));
   return payload;
 }
