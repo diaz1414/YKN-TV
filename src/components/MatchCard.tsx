@@ -246,7 +246,12 @@ const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
 
         {/* Center: Digital Stadium Score / Kickoff Clock */}
         <div className="flex flex-col items-center justify-center px-2">
-          {(isLive || isFinished) && match.score ? (
+          {isFinished && !match.score ? (
+            <div className="flex flex-col items-center">
+              <div className="text-xl md:text-2xl font-black font-display tracking-tight text-zinc-300">FT</div>
+              <span className="text-[8px] font-bold uppercase tracking-widest text-zinc-500 mt-0.5">Selesai</span>
+            </div>
+          ) : (isLive || isFinished) && match.score ? (
             <div className="flex flex-col items-center">
               <div className="text-2xl md:text-3xl font-black font-display tracking-tight text-white scoreboard-digital italic">
                 {match.score}

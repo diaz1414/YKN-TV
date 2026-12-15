@@ -48,18 +48,43 @@ function normalize(row, index, fallbackStatus) {
   const awayName = typeof away === 'string' ? away : away.name || away.name_en || row.away_name || row.away_team_name || 'TBD';
   const league = row.league || row.competition || {};
   const rawStatus = String(row.status || row.match_status || fallbackStatus).toLowerCase();
-  const status = /live|in.?play|playing/.test(rawStatus) ? 'live' : /finish|ended|full.?time|ft/.test(rawStatus) ? 'finished' : 'upcoming';
-  const score = row.score || row.result || (row.goals ? `${row.goals.home ?? ''} - ${row.goals.away ?? ''}` : undefined)
+  let status = /live|in.?play|playing/.test(rawStatus) ? 'live' : /finish|ended|full.?time|ft/.test(rawStatus) ? 'finished' : 'upcoming';
+  let score = row.score || row.result || (row.goals ? `${row.goals.home ?? ''} - ${row.goals.away ?? ''}` : undefined)
     || (row.homeTeamScore != null || row.awayTeamScore != null ? `${row.homeTeamScore ?? 0} - ${row.awayTeamScore ?? 0}` : undefined);
-  // Prefer a full timestamp; `time` may contain only HH:mm:ss and loses date.
-  const rawTime = row.kickoff || row.match_time || row.start_time || row.date || row.time || '';
-  const timestamp = /^\d{9,13}$/.test(String(rawTime))
-    ? new Date(Number(rawTime) * (String(rawTime).length === 10 ? 1000 : 1))
-    : new Date(rawTime);
-  const date = rawTime && !Number.isNaN(timestamp.getTime()) ? timestamp.toISOString() : String(rawTime);
-  const kickoffLabel = rawTime && !Number.isNaN(timestamp.getTime())
+  // This provider can send kickoff at midnight while `time` has the actual
+  // kickoff clock. Preserve the kickoff's WIB calendar date and combine both.
+  const baseTime = row.kickoff || row.match_time || row.start_time || row.date || row.time || '';
+  let timestamp = /^\d{9,13}$/.test(String(baseTime))
+    ? new Date(Number(baseTime) * (String(baseTime).length === 10 ? 1000 : 1))
+    : new Date(baseTime);
+  const clockMatch = String(row.time || '').match(/^(\d{1,2}):(\d{2})(?::\d{2})?$/);
+  if (clockMatch && !Number.isNaN(timestamp.getTime())) {
+    const dateParts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: WIB, year: 'numeric', month: '2-digit', day: '2-digit',
+    }).formatToParts(timestamp);
+    const part = Object.fromEntries(dateParts.map(({ type, value }) => [type, value]));
+    const wibDate = `${part.year}-${part.month}-${part.day}`;
+    timestamp = new Date(`${wibDate}T${clockMatch[1].padStart(2, '0')}:${clockMatch[2]}:00+07:00`);
+  }
+  const hasTimestamp = !Number.isNaN(timestamp.getTime());
+  const elapsedSinceKickoff = hasTimestamp ? Date.now() - timestamp.getTime() : -1;
+  let inferredFinished = false;
+  if (status === 'upcoming' && elapsedSinceKickoff > 0) {
+    // API statuses may remain "Upcoming" after kickoff; treat a recent kickoff
+    // as live for up to 3 hours, then move it to finished.
+    if (elapsedSinceKickoff <= 3 * 60 * 60 * 1000) status = 'live';
+    else {
+      status = 'finished';
+      inferredFinished = true;
+    }
+  }
+  if (inferredFinished && /^0\s*[-:]\s*0$/.test(String(score || '').trim())) score = undefined;
+
+  const rawTime = hasTimestamp ? timestamp.toISOString() : String(row.time || baseTime);
+  const date = hasTimestamp ? timestamp.toISOString() : String(baseTime);
+  const kickoffLabel = hasTimestamp
     ? new Intl.DateTimeFormat('id-ID', { timeZone: WIB, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(timestamp)
-    : String(rawTime).replace(/^(\d{1,2}:\d{2}):\d{2}$/, '$1');
+    : String(row.time || baseTime).replace(/^(\d{1,2}:\d{2}):\d{2}$/, '$1');
   return {
     id: String(row.id || row.match_id || row.match_id_external || `${rawTime}-${homeName}-${awayName}-${index}`),
     homeTeam: { name: homeName, logo: (typeof home === 'object' && (home.logo || home.image)) || row.home_flag || row.home_team_logo || row.home_logo || '' },
