@@ -71,14 +71,15 @@ const MatchCard = ({ match, onClick, viewerCount }: MatchCardProps) => {
       const now = new Date();
       const diffToPlayable = playableStart.getTime() - now.getTime();
       const diffToKickoff = kickoff.getTime() - now.getTime();
+      const isKickoffSoon = diffToKickoff > 0 && diffToKickoff <= 15 * 60 * 1000;
 
       if (diffToPlayable <= 0) {
         setTimeLeftStr('Buka Sekarang');
-        setIsStartingSoon(true);
+        setIsStartingSoon(isKickoffSoon);
       } else if (diffToKickoff < 60 * 60 * 1000) {
         const mins = Math.ceil(diffToPlayable / (1000 * 60));
         setTimeLeftStr(`Buka dlm ${mins}m`);
-        setIsStartingSoon(true);
+        setIsStartingSoon(isKickoffSoon);
       } else if (diffToKickoff < 24 * 60 * 60 * 1000) {
         const hours = Math.floor(diffToKickoff / (1000 * 60 * 60));
         const mins = Math.floor((diffToKickoff / (1000 * 60)) % 60);
