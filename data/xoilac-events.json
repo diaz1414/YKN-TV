@@ -2,9 +2,9 @@
   {
     "id_iptv": "xoilac-football-dj2ryohlw8kyq1z",
     "nama_channel": "xoilac-football-dj2ryohlw8kyq1z",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "UEFA Europa Conference  [Sepak Bola]",
     "player_1": "Panathinaikos",
     "player_2": "Brighton",
@@ -23,7 +23,7 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
@@ -32,23 +32,20 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-jw2r09h5lpy2rz8",
     "nama_channel": "xoilac-football-jw2r09h5lpy2rz8",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "CÚP LIÊN ĐOÀN ANH [Sepak Bola]",
     "player_1": "Fleetwood Town",
     "player_2": "Everton",
@@ -72,27 +69,24 @@
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
       0,
-      0,
-      0,
-      0,
+      2,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-pxwrxlhy6d9xryk",
     "nama_channel": "xoilac-football-pxwrxlhy6d9xryk",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "UEFA Europa Conference  [Sepak Bola]",
     "player_1": "AFC Ajax",
     "player_2": "Getafe",
@@ -107,11 +101,11 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/afc-ajax-vs-getafe-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      1,
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
+      1,
       0,
       0
     ],
@@ -119,24 +113,21 @@
       0,
       0,
       0,
-      0,
-      0,
+      2,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-x7lm7phxo9dlm2w",
     "nama_channel": "xoilac-football-x7lm7phxo9dlm2w",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Copa del Rey [Sepak Bola]",
     "player_1": "Real Avila CF",
     "player_2": "Real Madrid",
@@ -155,707 +146,21 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
       0,
-      0,
-      0,
-      0,
+      3,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-n54qllh4enx6qvy",
-    "nama_channel": "xoilac-football-n54qllh4enx6qvy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Iraq FA Cup [Sepak Bola]",
-    "player_1": "Duhok ",
-    "player_2": "Al Najaf",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/4jwq2gh479xm0ve.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/1l4rjnh6yd4m7vx.png",
-    "jadwal_event": "2026-12-17 21:15+07",
-    "jadwal_stop": "2026-12-17 23:45+07",
-    "deskripsi": "Saksikan pertandingan Duhok  vs Al Najaf live di YKN TV",
-    "deskripsi_en": "Watch Duhok  vs Al Najaf live on YKN TV",
-    "id_event": "xoilac-football-n54qllh4enx6qvy",
-    "xoilac_slug": "duhok-vs-al-najaf-luc-2115-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/duhok-vs-al-najaf-luc-2115-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      2,
-      2,
-      0,
-      2,
-      4,
-      0,
-      0
-    ],
-    "away_scores": [
-      2,
-      2,
-      0,
-      3,
-      2,
-      0,
-      0
-    ],
-    "status_id": 4,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-3glrw7h417eyqdy",
-    "nama_channel": "xoilac-football-3glrw7h417eyqdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "ICPD Division 1 [Sepak Bola]",
-    "player_1": "Al Shamiya",
-    "player_2": "Khaitan",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/y0or5jh1nkgqwzv.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/23xmvkho3w1qg8n.png",
-    "jadwal_event": "2026-12-17 21:25+07",
-    "jadwal_stop": "2026-12-17 23:55+07",
-    "deskripsi": "Saksikan pertandingan Al Shamiya vs Khaitan live di YKN TV",
-    "deskripsi_en": "Watch Al Shamiya vs Khaitan live on YKN TV",
-    "id_event": "xoilac-football-3glrw7h417eyqdy",
-    "xoilac_slug": "al-shamiya-vs-khaitan-luc-2125-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-shamiya-vs-khaitan-luc-2125-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      0,
-      0
-    ],
-    "away_scores": [
-      2,
-      2,
-      0,
-      2,
-      3,
-      0,
-      0
-    ],
-    "status_id": 4,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-pxwrxlhl15w9ryk",
-    "nama_channel": "xoilac-football-pxwrxlhl15w9ryk",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "ICPD Division 1 [Sepak Bola]",
-    "player_1": "Al Jazira FC",
-    "player_2": "Al-Yarmouk",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/x7lm7php5ljm2wd.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/x7lm7phkp8wm2wd.png",
-    "jadwal_event": "2026-12-17 21:25+07",
-    "jadwal_stop": "2026-12-17 23:55+07",
-    "deskripsi": "Saksikan pertandingan Al Jazira FC vs Al-Yarmouk live di YKN TV",
-    "deskripsi_en": "Watch Al Jazira FC vs Al-Yarmouk live on YKN TV",
-    "id_event": "xoilac-football-pxwrxlhl15w9ryk",
-    "xoilac_slug": "al-jazira-fc-vs-al-yarmouk-luc-2125-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-jazira-fc-vs-al-yarmouk-luc-2125-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      1,
-      0,
-      0,
-      2,
-      1,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      2,
-      5,
-      0,
-      0
-    ],
-    "status_id": 4,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-4wyrn4h63ll3q86",
-    "nama_channel": "xoilac-football-4wyrn4h63ll3q86",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Ngoại hạng Azerbaijan [Sepak Bola]",
-    "player_1": "Qarabag",
-    "player_2": "FK Kapaz Ganca",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/56ypq3nhjnemd7o.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/dn1m1gh49wgmoep.png",
-    "jadwal_event": "2026-12-17 21:30+07",
-    "jadwal_stop": "2026-12-18 00:00+07",
-    "deskripsi": "Saksikan pertandingan Qarabag vs FK Kapaz Ganca live di YKN TV",
-    "deskripsi_en": "Watch Qarabag vs FK Kapaz Ganca live on YKN TV",
-    "id_event": "xoilac-football-4wyrn4h63ll3q86",
-    "xoilac_slug": "qarabag-vs-fk-kapaz-ganca-luc-2130-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/qarabag-vs-fk-kapaz-ganca-luc-2130-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      1,
-      0,
-      0,
-      0,
-      11,
-      0,
-      0
-    ],
-    "away_scores": [
-      1,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 4,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-4wyrn4h63162q86",
-    "nama_channel": "xoilac-football-4wyrn4h63162q86",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "VĐQG Ả-rập Xê-út [Sepak Bola]",
-    "player_1": "Al Riyadh",
-    "player_2": "Al Ittihad(KSA)",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/y0or5jhlg17qwzv.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/9vjxm8ghyv3r6od.png",
-    "jadwal_event": "2026-12-17 21:45+07",
-    "jadwal_stop": "2026-12-18 00:15+07",
-    "deskripsi": "Saksikan pertandingan Al Riyadh vs Al Ittihad(KSA) live di YKN TV",
-    "deskripsi_en": "Watch Al Riyadh vs Al Ittihad(KSA) live on YKN TV",
-    "id_event": "xoilac-football-4wyrn4h63162q86",
-    "xoilac_slug": "al-riyadh-vs-al-ittihadksa-luc-2145-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-riyadh-vs-al-ittihadksa-luc-2145-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      0
-    ],
-    "away_scores": [
-      2,
-      2,
-      0,
-      0,
-      4,
-      0,
-      0
-    ],
-    "status_id": 4,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-4jwq2ghnjwpem0v",
-    "nama_channel": "xoilac-football-4jwq2ghnjwpem0v",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Giải Trẻ Ý [Sepak Bola]",
-    "player_1": "Verona Youth",
-    "player_2": "Sassuolo U20",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/dn1m1ghe3e2moep.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/y39mp1h5pddmojx.png",
-    "jadwal_event": "2026-12-17 22:00+07",
-    "jadwal_stop": "2026-12-18 00:30+07",
-    "deskripsi": "Saksikan pertandingan Verona Youth vs Sassuolo U20 live di YKN TV",
-    "deskripsi_en": "Watch Verona Youth vs Sassuolo U20 live on YKN TV",
-    "id_event": "xoilac-football-4jwq2ghnjwpem0v",
-    "xoilac_slug": "verona-youth-vs-sassuolo-u20-luc-2200-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/verona-youth-vs-sassuolo-u20-luc-2200-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      1,
-      7,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      0,
-      0
-    ],
-    "status_id": 3,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-vjxm8ghkgey7r6o",
-    "nama_channel": "xoilac-football-vjxm8ghkgey7r6o",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Ethiopian Higher League [Sepak Bola]",
-    "player_1": "Yirga Chefe Bunna",
-    "player_2": "Dessie Ketema",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/n54qllhjozxqvy9.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/3glrw7hzv3dqdyj.png",
-    "jadwal_event": "2026-12-17 22:00+07",
-    "jadwal_stop": "2026-12-18 00:30+07",
-    "deskripsi": "Saksikan pertandingan Yirga Chefe Bunna vs Dessie Ketema live di YKN TV",
-    "deskripsi_en": "Watch Yirga Chefe Bunna vs Dessie Ketema live on YKN TV",
-    "id_event": "xoilac-football-vjxm8ghkgey7r6o",
-    "xoilac_slug": "yirga-chefe-bunna-vs-dessie-ketema-luc-2200-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/yirga-chefe-bunna-vs-dessie-ketema-luc-2200-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      3,
-      0,
-      0
-    ],
-    "status_id": 3,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-x7lm7phxo3nxm2w",
-    "nama_channel": "xoilac-football-x7lm7phxo3nxm2w",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Oman Sultan Cup [Sepak Bola]",
-    "player_1": "Al Seeb SC",
-    "player_2": "Oman Club",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/2y8m4zh3j29ql07.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l5ergpho0w7r8k0.png",
-    "jadwal_event": "2026-12-17 22:10+07",
-    "jadwal_stop": "2026-12-18 00:40+07",
-    "deskripsi": "Saksikan pertandingan Al Seeb SC vs Oman Club live di YKN TV",
-    "deskripsi_en": "Watch Al Seeb SC vs Oman Club live on YKN TV",
-    "id_event": "xoilac-football-x7lm7phxo3nxm2w",
-    "xoilac_slug": "al-seeb-sc-vs-oman-club-luc-2210-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-seeb-sc-vs-oman-club-luc-2210-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      2,
-      2,
-      0,
-      0,
-      2,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      2,
-      0,
-      0
-    ],
-    "status_id": 3,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-dj2ryoh7y7kxq1z",
-    "nama_channel": "xoilac-football-dj2ryoh7y7kxq1z",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Khalid bin Hamad Cup [Sepak Bola]",
-    "player_1": "Al-Muharraq",
-    "player_2": "Al Khaldiya",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/l965mkyhv8vr1ge.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/dj2ryohg20wq1zp.png",
-    "jadwal_event": "2026-12-17 22:30+07",
-    "jadwal_stop": "2026-12-18 01:00+07",
-    "deskripsi": "Saksikan pertandingan Al-Muharraq vs Al Khaldiya live di YKN TV",
-    "deskripsi_en": "Watch Al-Muharraq vs Al Khaldiya live on YKN TV",
-    "id_event": "xoilac-football-dj2ryoh7y7kxq1z",
-    "xoilac_slug": "al-muharraq-vs-al-khaldiya-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-muharraq-vs-al-khaldiya-luc-2300-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0
-    ],
-    "status_id": 2,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel18"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-1l4rjnhnye2wm7v",
-    "nama_channel": "xoilac-football-1l4rjnhnye2wm7v",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Kuwait Premier League [Sepak Bola]",
-    "player_1": "Al-Arabi SC (Kuwait)",
-    "player_2": "Al-Salmiya",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/pxwrxlhg1n0ryk0.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/dn1m1gh484vmoep.png",
-    "jadwal_event": "2026-12-17 22:45+07",
-    "jadwal_stop": "2026-12-18 01:15+07",
-    "deskripsi": "Saksikan pertandingan Al-Arabi SC (Kuwait) vs Al-Salmiya live di YKN TV",
-    "deskripsi_en": "Watch Al-Arabi SC (Kuwait) vs Al-Salmiya live on YKN TV",
-    "id_event": "xoilac-football-1l4rjnhnye2wm7v",
-    "xoilac_slug": "al-arabi-sc-kuwait-vs-al-salmiya-luc-2245-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-arabi-sc-kuwait-vs-al-salmiya-luc-2245-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0
-    ],
-    "status_id": 2,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel16"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-football-318q66hxedx7qo9",
-    "nama_channel": "xoilac-football-318q66hxedx7qo9",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "VĐQG Ả-rập Xê-út [Sepak Bola]",
-    "player_1": "Al Hilal",
-    "player_2": "Abha",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/kdj2ryohw6wq1zp.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/318q66hoopzqo9j.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Al Hilal vs Abha live di YKN TV",
-    "deskripsi_en": "Watch Al Hilal vs Abha live on YKN TV",
-    "id_event": "xoilac-football-318q66hxedx7qo9",
-    "xoilac_slug": "al-hilal-vs-abha-luc-0030-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-hilal-vs-abha-luc-0030-ngay-18-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-football-965mkyh84yzpr1g",
-    "nama_channel": "xoilac-football-965mkyh84yzpr1g",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Qatar-UAE Super Cup [Sepak Bola]",
-    "player_1": "Al-Shamal Sports Club",
-    "player_2": "Shabab Al Ahli",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/318q66ho4xnqo9j.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l5ergphoevor8k0.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Al-Shamal Sports Club vs Shabab Al Ahli live di YKN TV",
-    "deskripsi_en": "Watch Al-Shamal Sports Club vs Shabab Al Ahli live on YKN TV",
-    "id_event": "xoilac-football-965mkyh84yzpr1g",
-    "xoilac_slug": "al-shamal-sports-club-vs-shabab-al-ahli-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-shamal-sports-club-vs-shabab-al-ahli-luc-2300-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-football-l5ergphk3ller8k",
-    "nama_channel": "xoilac-football-l5ergphk3ller8k",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Syrian Premier League [Sepak Bola]",
-    "player_1": "Al-Horiyah",
-    "player_2": "Qamishli",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/y0or5jhl3weqwzv.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/pxwrxlhz5d6ryk0.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Al-Horiyah vs Qamishli live di YKN TV",
-    "deskripsi_en": "Watch Al-Horiyah vs Qamishli live on YKN TV",
-    "id_event": "xoilac-football-l5ergphk3ller8k",
-    "xoilac_slug": "al-horiyah-vs-qamishli-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-horiyah-vs-qamishli-luc-2300-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-football-23xmvkhyo6d1qg8",
-    "nama_channel": "xoilac-football-23xmvkhyo6d1qg8",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Iraq FA Cup [Sepak Bola]",
-    "player_1": "Al-Naft SC",
-    "player_2": "Al Qasim SC",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/pxwrxlhgp8eryk0.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/ednm9whz372ryox.png",
-    "jadwal_event": "2026-12-17 23:30+07",
-    "jadwal_stop": "2026-12-18 02:00+07",
-    "deskripsi": "Saksikan pertandingan Al-Naft SC vs Al Qasim SC live di YKN TV",
-    "deskripsi_en": "Watch Al-Naft SC vs Al Qasim SC live on YKN TV",
-    "id_event": "xoilac-football-23xmvkhyo6d1qg8",
-    "xoilac_slug": "al-naft-sc-vs-al-qasim-sc-luc-2330-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/al-naft-sc-vs-al-qasim-sc-luc-2330-ngay-17-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-football-965mkyh84y2er1g",
-    "nama_channel": "xoilac-football-965mkyh84y2er1g",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "VĐQG Na Uy [Sepak Bola]",
-    "player_1": "Kongsvinger",
-    "player_2": "Ham-Kam",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/l5ergphov48r8k0.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/vl7oqdehkg9r510.png",
-    "jadwal_event": "2026-12-18 00:00+07",
-    "jadwal_stop": "2026-12-18 02:30+07",
-    "deskripsi": "Saksikan pertandingan Kongsvinger vs Ham-Kam live di YKN TV",
-    "deskripsi_en": "Watch Kongsvinger vs Ham-Kam live on YKN TV",
-    "id_event": "xoilac-football-965mkyh84y2er1g",
-    "xoilac_slug": "kongsvinger-vs-ham-kam-luc-0000-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/kongsvinger-vs-ham-kam-luc-0000-ngay-18-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-football-zp5rzgh3j69oq82",
-    "nama_channel": "xoilac-football-zp5rzgh3j69oq82",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Cúp Hà Lan [Sepak Bola]",
-    "player_1": "Excelsior 31",
-    "player_2": "NEC Nijmegen",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/p4jwq2gh8z4m0ve.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/9k82rekh4yzrepz.png",
-    "jadwal_event": "2026-12-18 00:45+07",
-    "jadwal_stop": "2026-12-18 03:15+07",
-    "deskripsi": "Saksikan pertandingan Excelsior 31 vs NEC Nijmegen live di YKN TV",
-    "deskripsi_en": "Watch Excelsior 31 vs NEC Nijmegen live on YKN TV",
-    "id_event": "xoilac-football-zp5rzgh3j69oq82",
-    "xoilac_slug": "excelsior-31-vs-nec-nijmegen-luc-0045-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/excelsior-31-vs-nec-nijmegen-luc-0045-ngay-18-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
     "streams_all": []
   },
   {
@@ -878,24 +183,24 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/andorra-cf-vs-tenerife-luc-0100-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      4,
+      9,
+      1,
       0
     ],
     "away_scores": [
+      1,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
+      5,
+      4,
+      1,
       0
     ],
-    "status_id": 1,
+    "status_id": 5,
     "is_hot": 0,
     "streams_all": []
   },
@@ -919,24 +224,24 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/cadiz-cf-vs-sporting-gijon-luc-0100-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      1,
+      1,
+      1,
+      2,
+      8,
+      2,
       0
     ],
     "away_scores": [
+      1,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
+      6,
+      6,
+      4,
       0
     ],
-    "status_id": 1,
+    "status_id": 5,
     "is_hot": 0,
     "streams_all": []
   },
@@ -963,21 +268,21 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      3,
       0,
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
+      1,
+      3,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 4,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1001,24 +306,24 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/brighton-u21-vs-porto-u21-luc-0200-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
+      2,
       0,
       0,
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
+      1,
       0,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 4,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1054,12 +359,12 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      3,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 4,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1092,15 +397,15 @@
       0
     ],
     "away_scores": [
-      0,
-      0,
+      2,
+      2,
       0,
       0,
       0,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 4,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1127,8 +432,8 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      2,
       0,
       0
     ],
@@ -1136,12 +441,12 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1165,11 +470,11 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/sporting-braga-vs-egnatia-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
+      1,
+      2,
       0,
       0
     ],
@@ -1178,11 +483,11 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1209,8 +514,8 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      1,
       0,
       0
     ],
@@ -1219,11 +524,11 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1247,11 +552,11 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/as-monaco-vs-lincoln-red-imps-fc-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      2,
+      2,
       0,
       0,
-      0,
-      0,
-      0,
+      2,
       0,
       0
     ],
@@ -1260,11 +565,11 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1291,21 +596,21 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      1,
       0,
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
+      2,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1329,11 +634,11 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/atalanta-vs-mjallby-aif-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      2,
+      2,
       0,
       0,
-      0,
-      0,
-      0,
+      5,
       0,
       0
     ],
@@ -1346,7 +651,7 @@
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1374,7 +679,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
@@ -1383,11 +688,11 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1415,7 +720,7 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
@@ -1424,11 +729,11 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1452,11 +757,11 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/lugano-vs-sint-truidense-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      2,
+      2,
       0,
       0,
-      0,
-      0,
-      0,
+      1,
       0,
       0
     ],
@@ -1465,11 +770,11 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1496,21 +801,21 @@
       0,
       0,
       0,
-      0,
-      0,
+      2,
+      1,
       0,
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
+      1,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1538,7 +843,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
@@ -1546,12 +851,12 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1579,7 +884,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
@@ -1588,11 +893,11 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1620,20 +925,20 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
       0,
-      0,
-      0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1657,11 +962,11 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/kaa-gent-vs-brann-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
+      1,
+      1,
       0,
       0,
-      0,
-      0,
-      0,
+      3,
       0,
       0
     ],
@@ -1669,12 +974,12 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1701,8 +1006,8 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      6,
       0,
       0
     ],
@@ -1711,11 +1016,11 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1748,15 +1053,15 @@
       0
     ],
     "away_scores": [
+      1,
+      1,
       0,
       0,
-      0,
-      0,
-      0,
+      1,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1780,8 +1085,8 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/twente-fc-vs-fc-kairat-luc-0300-ngay-18-12-2026/",
     "sport_type": "football",
     "home_scores": [
-      0,
-      0,
+      1,
+      1,
       0,
       0,
       0,
@@ -1792,12 +1097,12 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      2,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -1825,7 +1130,7 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0
     ],
@@ -1833,12 +1138,12 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -3977,9 +3282,9 @@
   {
     "id_iptv": "xoilac-football-y39mp1h683x3moj",
     "nama_channel": "xoilac-football-y39mp1h683x3moj",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Frosinone",
     "player_2": "Lazio",
@@ -4013,13 +3318,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-8yomo4h1d48pq0j",
@@ -4516,9 +3815,9 @@
   {
     "id_iptv": "xoilac-football-vjxm8ghe62e1r6o",
     "nama_channel": "xoilac-football-vjxm8ghe62e1r6o",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "Bayern Munich",
     "player_2": "Werder Bremen",
@@ -4552,13 +3851,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-zp5rzgh37609q82",
@@ -4809,9 +4102,9 @@
   {
     "id_iptv": "xoilac-football-dn1m1ghld4w3moe",
     "nama_channel": "xoilac-football-dn1m1ghld4w3moe",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Lecce",
     "player_2": "Inter Milan",
@@ -4845,13 +4138,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-jw2r09h5nwwerz8",
@@ -8464,9 +7751,9 @@
   {
     "id_iptv": "xoilac-football-n54qllhny699qvy",
     "nama_channel": "xoilac-football-n54qllhny699qvy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Brentford",
     "player_2": "Newcastle United",
@@ -8500,9 +7787,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-vjxm8ghe6g83r6o",
@@ -8999,9 +8284,9 @@
   {
     "id_iptv": "xoilac-football-n54qllhn6d7yqvy",
     "nama_channel": "xoilac-football-n54qllhn6d7yqvy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Sevilla",
     "player_2": "Racing Santander",
@@ -9035,9 +8320,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-vjxm8ghe63ejr6o",
@@ -9247,9 +8530,9 @@
   {
     "id_iptv": "xoilac-football-3glrw7hnewv4qdy",
     "nama_channel": "xoilac-football-3glrw7hnewv4qdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Sassuolo",
     "player_2": "Parma",
@@ -9283,9 +8566,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-4jwq2ghnj995m0v",
@@ -9618,9 +8899,9 @@
   {
     "id_iptv": "xoilac-football-4jwq2ghnj0gvm0v",
     "nama_channel": "xoilac-football-4jwq2ghnj0gvm0v",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "Bayer Leverkusen",
     "player_2": "Eintracht Frankfurt",
@@ -9654,16 +8935,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-6ypq3nhvo4kdmd7",
     "nama_channel": "xoilac-football-6ypq3nhvo4kdmd7",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "SV 07 Elversberg",
     "player_2": "Hamburger SV",
@@ -9697,16 +8976,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-dn1m1ghlzo97moe",
     "nama_channel": "xoilac-football-dn1m1ghlzo97moe",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "Augsburg",
     "player_2": "Paderborn 07",
@@ -9740,9 +9017,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-n54qllh4ejd1qvy",
@@ -9788,9 +9063,9 @@
   {
     "id_iptv": "xoilac-football-vjxm8ghe62k1r6o",
     "nama_channel": "xoilac-football-vjxm8ghe62k1r6o",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "Mainz 05",
     "player_2": "FC Köln",
@@ -9824,9 +9099,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-y0or5jh94g1jqwz",
@@ -9954,9 +9227,9 @@
   {
     "id_iptv": "xoilac-football-3glrw7hne50yqdy",
     "nama_channel": "xoilac-football-3glrw7hne50yqdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "AFC Bournemouth ",
     "player_2": "Coventry City",
@@ -9990,16 +9263,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-8yomo4h1jox7q0j",
     "nama_channel": "xoilac-football-8yomo4h1jox7q0j",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Manchester City",
     "player_2": "Hull City",
@@ -10033,9 +9304,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-dj2ryohl01dnq1z",
@@ -10122,9 +9391,9 @@
   {
     "id_iptv": "xoilac-football-dn1m1ghldzkzmoe",
     "nama_channel": "xoilac-football-dn1m1ghldzkzmoe",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Leeds United",
     "player_2": "Fulham",
@@ -10158,9 +9427,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-ednm9whw4zv1ryo",
@@ -10411,9 +9678,9 @@
   {
     "id_iptv": "xoilac-football-23xmvkh6jx8jqg8",
     "nama_channel": "xoilac-football-23xmvkh6jx8jqg8",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Valencia CF",
     "player_2": "Espanyol",
@@ -10447,9 +9714,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-pxwrxlhyoeygryk",
@@ -11192,9 +10457,9 @@
   {
     "id_iptv": "xoilac-football-8yomo4h1j7ngq0j",
     "nama_channel": "xoilac-football-8yomo4h1j7ngq0j",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "AC Milan",
     "player_2": "Como",
@@ -11228,9 +10493,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-ednm9wh59ge5ryo",
@@ -11563,9 +10826,9 @@
   {
     "id_iptv": "xoilac-football-23xmvkh6jgyvqg8",
     "nama_channel": "xoilac-football-23xmvkh6jgyvqg8",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "RB Leipzig",
     "player_2": "Dortmund",
@@ -11599,9 +10862,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-2y8m4zh59x62ql0",
@@ -11688,9 +10949,9 @@
   {
     "id_iptv": "xoilac-football-jw2r09hkdv7orz8",
     "nama_channel": "xoilac-football-jw2r09hkdv7orz8",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Liverpool",
     "player_2": "Tottenham",
@@ -11724,9 +10985,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-vjxm8ghe6l25r6o",
@@ -11772,9 +11031,9 @@
   {
     "id_iptv": "xoilac-football-x7lm7phjepzvm2w",
     "nama_channel": "xoilac-football-x7lm7phjepzvm2w",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Osasuna",
     "player_2": "Villarreal",
@@ -11808,9 +11067,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-3glrw7hnellwqdy",
@@ -12389,9 +11646,9 @@
   {
     "id_iptv": "xoilac-football-zp5rzghge7yjq82",
     "nama_channel": "xoilac-football-zp5rzghge7yjq82",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "AS Roma",
     "player_2": "Juventus",
@@ -12425,16 +11682,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-3glrw7hn5o7nqdy",
     "nama_channel": "xoilac-football-3glrw7hn5o7nqdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Barcelona",
     "player_2": "Real Sociedad",
@@ -12468,9 +11723,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-dj2ryohl041zq1z",
@@ -12639,9 +11892,9 @@
   {
     "id_iptv": "xoilac-football-y39mp1hd519emoj",
     "nama_channel": "xoilac-football-y39mp1hd519emoj",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Coupe de France [Sepak Bola]",
     "player_1": "Saint-Pierre Milizac",
     "player_2": "PSG",
@@ -12675,9 +11928,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-4wyrn4hye770q86",
@@ -15347,9 +14598,9 @@
   {
     "id_iptv": "xoilac-football-l5ergph4jo9pr8k",
     "nama_channel": "xoilac-football-l5ergph4jo9pr8k",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Fiorentina",
     "player_2": "Bologna",
@@ -15383,9 +14634,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-x7lm7phxgy02m2w",
@@ -16005,9 +15254,9 @@
   {
     "id_iptv": "xoilac-football-y0or5jh8k1nwqwz",
     "nama_channel": "xoilac-football-y0or5jh8k1nwqwz",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Rayo Vallecano",
     "player_2": "Malaga",
@@ -16041,9 +15290,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-zp5rzgh3j763q82",
@@ -16540,9 +15787,9 @@
   {
     "id_iptv": "xoilac-football-2y8m4zh5d32pql0",
     "nama_channel": "xoilac-football-2y8m4zh5d32pql0",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Venezia",
     "player_2": "Monza",
@@ -16576,9 +15823,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-3glrw7hn86knqdy",
@@ -16706,9 +15951,9 @@
   {
     "id_iptv": "xoilac-football-k82rekhgd4njrep",
     "nama_channel": "xoilac-football-k82rekhgd4njrep",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Brighton",
     "player_2": "Ipswich Town",
@@ -16742,16 +15987,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-l5ergph4j6dor8k",
     "nama_channel": "xoilac-football-l5ergph4j6dor8k",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Nottingham Forest",
     "player_2": "Everton",
@@ -16785,16 +16028,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-l7oqdehgzn7dr51",
     "nama_channel": "xoilac-football-l7oqdehgzn7dr51",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Torino",
     "player_2": "Cagliari",
@@ -16828,16 +16069,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-vjxm8gheo63pr6o",
     "nama_channel": "xoilac-football-vjxm8gheo63pr6o",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Sunderland",
     "player_2": "Crystal Palace",
@@ -16871,9 +16110,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-y0or5jh9xyedqwz",
@@ -17042,9 +16279,9 @@
   {
     "id_iptv": "xoilac-football-y39mp1h6nkd9moj",
     "nama_channel": "xoilac-football-y39mp1h6nkd9moj",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "SC Freiburg",
     "player_2": "VfB Stuttgart",
@@ -17078,9 +16315,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-3glrw7hne582qdy",
@@ -17290,9 +16525,9 @@
   {
     "id_iptv": "xoilac-football-6ypq3nhvo137md7",
     "nama_channel": "xoilac-football-6ypq3nhvo137md7",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "RC Celta",
     "player_2": "Atletico Madrid",
@@ -17326,9 +16561,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-y0or5jh8k68gqwz",
@@ -17989,9 +17222,9 @@
   {
     "id_iptv": "xoilac-football-y0or5jh9lxl8qwz",
     "nama_channel": "xoilac-football-y0or5jh9lxl8qwz",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Siêu Cúp Saudi  [Sepak Bola]",
     "player_1": "Al Nassr",
     "player_2": "Al Kholood",
@@ -18025,9 +17258,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-23xmvkh659vjqg8",
@@ -18114,9 +17345,9 @@
   {
     "id_iptv": "xoilac-football-8yomo4h1jo97q0j",
     "nama_channel": "xoilac-football-8yomo4h1jo97q0j",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Arsenal",
     "player_2": "Manchester United",
@@ -18150,9 +17381,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-8yomo4hyk05kq0j",
@@ -18321,9 +17550,9 @@
   {
     "id_iptv": "xoilac-football-jw2r09hkvp52rz8",
     "nama_channel": "xoilac-football-jw2r09hkvp52rz8",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "Union Berlin",
     "player_2": "TSG Hoffenheim",
@@ -18357,9 +17586,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-l7oqdehj6l17r51",
@@ -18487,9 +17714,9 @@
   {
     "id_iptv": "xoilac-football-ednm9whwlkj1ryo",
     "nama_channel": "xoilac-football-ednm9whwlkj1ryo",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Genoa",
     "player_2": "Udinese",
@@ -18523,16 +17750,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-2y8m4zh5916xql0",
     "nama_channel": "xoilac-football-2y8m4zh5916xql0",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Alavés",
     "player_2": "Elche CF",
@@ -18566,9 +17791,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-pxwrxlhyoeyvryk",
@@ -18614,9 +17837,9 @@
   {
     "id_iptv": "xoilac-football-vjxm8ghe6xlkr6o",
     "nama_channel": "xoilac-football-vjxm8ghe6xlkr6o",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Getafe",
     "player_2": "Levante",
@@ -18650,9 +17873,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-x7lm7phje8jwm2w",
@@ -19026,9 +18247,9 @@
   {
     "id_iptv": "xoilac-football-dj2ryohl0d77q1z",
     "nama_channel": "xoilac-football-dj2ryohl0d77q1z",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Bundesliga [Sepak Bola]",
     "player_1": "Schalke 04",
     "player_2": "B. Monchengladbach",
@@ -19062,9 +18283,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-zp5rzghgv05kq82",
@@ -19315,9 +18534,9 @@
   {
     "id_iptv": "xoilac-football-x7lm7phjdkl2m2w",
     "nama_channel": "xoilac-football-x7lm7phjdkl2m2w",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Serie A [Sepak Bola]",
     "player_1": "Atalanta",
     "player_2": "Napoli",
@@ -19351,9 +18570,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-2y8m4zhvjw65ql0",
@@ -19481,9 +18698,9 @@
   {
     "id_iptv": "xoilac-football-pxwrxlhyov55ryk",
     "nama_channel": "xoilac-football-pxwrxlhyov55ryk",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Dep. La Coruna",
     "player_2": "Real Madrid",
@@ -19517,9 +18734,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-23xmvkh61k91qg8",
@@ -21902,9 +21117,9 @@
   {
     "id_iptv": "xoilac-football-318q66hxdpndqo9",
     "nama_channel": "xoilac-football-318q66hxdpndqo9",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "Ngoại Hạng Anh [Sepak Bola]",
     "player_1": "Chelsea",
     "player_2": "Aston Villa",
@@ -21938,16 +21153,14 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-8yomo4h1oz34q0j",
     "nama_channel": "xoilac-football-8yomo4h1oz34q0j",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1",
+    "url_iptv": "",
     "url_license": "",
-    "jenis": "iframe",
+    "jenis": "xoilac",
     "nama_event": "La Liga [Sepak Bola]",
     "player_1": "Athletic Bilbao",
     "player_2": "Real Betis",
@@ -21981,9 +21194,7 @@
     ],
     "status_id": 1,
     "is_hot": 1,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1"
-    ]
+    "streams_all": []
   },
   {
     "id_iptv": "xoilac-football-x7lm7phjyw82m2w",
@@ -22888,158 +22099,6 @@
     "streams_all": []
   },
   {
-    "id_iptv": "xoilac-basketball-x7lm73t364dnr2w",
-    "nama_channel": "xoilac-basketball-x7lm73t364dnr2w",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Basketball Super League [Bola Basket]",
-    "player_1": "Olimp Chelyabinsk",
-    "player_2": "CSKA Moscow 2",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/4wyrn1te0kdq86p.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l965mk8tj9gm1ge.png",
-    "jadwal_event": "2026-12-17 21:00+07",
-    "jadwal_stop": "2026-12-17 23:30+07",
-    "deskripsi": "Saksikan pertandingan Olimp Chelyabinsk vs CSKA Moscow 2 live di YKN TV",
-    "deskripsi_en": "Watch Olimp Chelyabinsk vs CSKA Moscow 2 live on YKN TV",
-    "id_event": "xoilac-basketball-x7lm73t364dnr2w",
-    "xoilac_slug": "olimp-chelyabinsk-vs-cska-moscow-2-luc-2100-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/olimp-chelyabinsk-vs-cska-moscow-2-luc-2100-ngay-17-12-2026/",
-    "sport_type": "basketball",
-    "home_scores": [
-      19,
-      29,
-      18,
-      18,
-      0
-    ],
-    "away_scores": [
-      17,
-      20,
-      23,
-      13,
-      0
-    ],
-    "status_id": 8,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-basketball-l7oqd4t8p7wlq51",
-    "nama_channel": "xoilac-basketball-l7oqd4t8p7wlq51",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Basketball Super League [Bola Basket]",
-    "player_1": "Dome Springs Izhevsk",
-    "player_2": "Dynamo Ufa",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/gy0or5gt2v3qwzv.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/yl5ergytzj4r8k0.png",
-    "jadwal_event": "2026-12-17 22:00+07",
-    "jadwal_stop": "2026-12-18 00:30+07",
-    "deskripsi": "Saksikan pertandingan Dome Springs Izhevsk vs Dynamo Ufa live di YKN TV",
-    "deskripsi_en": "Watch Dome Springs Izhevsk vs Dynamo Ufa live on YKN TV",
-    "id_event": "xoilac-basketball-l7oqd4t8p7wlq51",
-    "xoilac_slug": "dome-springs-izhevsk-vs-dynamo-ufa-luc-2200-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/dome-springs-izhevsk-vs-dynamo-ufa-luc-2200-ngay-17-12-2026/",
-    "sport_type": "basketball",
-    "home_scores": [
-      23,
-      19,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      21,
-      18,
-      0,
-      0,
-      0
-    ],
-    "status_id": 5,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-basketball-zp5rzkt6k97kr82",
-    "nama_channel": "xoilac-basketball-zp5rzkt6k97kr82",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "VTB United League [Bola Basket]",
-    "player_1": "Zenit Petersburg",
-    "player_2": "Lokomotiv Kuban",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/vl7oqd4tzwwq510.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/9vjxm8xtoz2q6od.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Zenit Petersburg vs Lokomotiv Kuban live di YKN TV",
-    "deskripsi_en": "Watch Zenit Petersburg vs Lokomotiv Kuban live on YKN TV",
-    "id_event": "xoilac-basketball-zp5rzkt6k97kr82",
-    "xoilac_slug": "zenit-petersburg-vs-lokomotiv-kuban-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/zenit-petersburg-vs-lokomotiv-kuban-luc-2300-ngay-17-12-2026/",
-    "sport_type": "basketball",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-basketball-y39mp4t0lvlomoj",
-    "nama_channel": "xoilac-basketball-y39mp4t0lvlomoj",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "EuroLeague [Bola Basket]",
-    "player_1": "Hapoel Tel Aviv",
-    "player_2": "Zalgiris Kaunas",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/8y39mp4tlolmojx.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/9k82re8t422repz.png",
-    "jadwal_event": "2026-12-18 01:00+07",
-    "jadwal_stop": "2026-12-18 03:30+07",
-    "deskripsi": "Saksikan pertandingan Hapoel Tel Aviv vs Zalgiris Kaunas live di YKN TV",
-    "deskripsi_en": "Watch Hapoel Tel Aviv vs Zalgiris Kaunas live on YKN TV",
-    "id_event": "xoilac-basketball-y39mp4t0lvlomoj",
-    "xoilac_slug": "hapoel-tel-aviv-vs-zalgiris-kaunas-luc-0100-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/hapoel-tel-aviv-vs-zalgiris-kaunas-luc-0100-ngay-18-12-2026/",
-    "sport_type": "basketball",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
     "id_iptv": "xoilac-basketball-l5ergytl1o2lr8k",
     "nama_channel": "xoilac-basketball-l5ergytl1o2lr8k",
     "url_iptv": "",
@@ -23059,20 +22118,20 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/lyon-villeurbanne-vs-bc-dubai-luc-0200-ngay-18-12-2026/",
     "sport_type": "basketball",
     "home_scores": [
-      0,
-      0,
-      0,
+      22,
+      13,
+      27,
       0,
       0
     ],
     "away_scores": [
-      0,
-      0,
-      0,
+      25,
+      29,
+      18,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 8,
     "is_hot": 0,
     "streams_all": []
   },
@@ -23096,20 +22155,20 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/fenerbahce-istanbul-vs-maccabi-tel-aviv-luc-0200-ngay-18-12-2026/",
     "sport_type": "basketball",
     "home_scores": [
-      0,
-      0,
-      0,
+      24,
+      21,
+      19,
       0,
       0
     ],
     "away_scores": [
-      0,
-      0,
-      0,
+      17,
+      27,
+      19,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 6,
     "is_hot": 0,
     "streams_all": []
   },
@@ -23133,20 +22192,20 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/real-madrid-vs-valencia-luc-0245-ngay-18-12-2026/",
     "sport_type": "basketball",
     "home_scores": [
-      0,
-      0,
+      29,
+      19,
       0,
       0,
       0
     ],
     "away_scores": [
-      0,
-      0,
+      26,
+      14,
       0,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 4,
     "is_hot": 0,
     "streams_all": []
   },
@@ -27184,109 +26243,6 @@
     "streams_all": []
   },
   {
-    "id_iptv": "xoilac-tennis-23xmvvfl1dn4mg8",
-    "nama_channel": "xoilac-tennis-23xmvvfl1dn4mg8",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "WTA 125 Limoges, France Women Singles [Tenis]",
-    "player_1": "Ekaterina Alexandrova",
-    "player_2": "Mia Ristic",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/jw2r0jfx333mz84.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l5erg1fk2k0r8k0.png",
-    "jadwal_event": "2026-12-17 22:30+07",
-    "jadwal_stop": "2026-12-18 01:00+07",
-    "deskripsi": "Saksikan pertandingan Ekaterina Alexandrova vs Mia Ristic live di YKN TV",
-    "deskripsi_en": "Watch Ekaterina Alexandrova vs Mia Ristic live on YKN TV",
-    "id_event": "xoilac-tennis-23xmvvfl1dn4mg8",
-    "xoilac_slug": "ekaterina-alexandrova-vs-mia-ristic-luc-2050-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/ekaterina-alexandrova-vs-mia-ristic-luc-2050-ngay-17-12-2026/",
-    "sport_type": "tennis",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 51,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel31"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-tennis-965mk4f0d3xnr1g",
-    "nama_channel": "xoilac-tennis-965mk4f0d3xnr1g",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "ATP Challenger La Paz 2, Bolivia Men Singles [Tenis]",
-    "player_1": "Brandon Perez",
-    "player_2": "Mateus Alves",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/1l4rjwfxw97m7vx.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l5erg1f535zr8k0.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Brandon Perez vs Mateus Alves live di YKN TV",
-    "deskripsi_en": "Watch Brandon Perez vs Mateus Alves live on YKN TV",
-    "id_event": "xoilac-tennis-965mk4f0d3xnr1g",
-    "xoilac_slug": "brandon-perez-vs-mateus-alves-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/brandon-perez-vs-mateus-alves-luc-2300-ngay-17-12-2026/",
-    "sport_type": "tennis",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-tennis-zp5rz3fdvzl1m82",
-    "nama_channel": "xoilac-tennis-zp5rz3fdvzl1m82",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "WTA 125 Limoges, France Women Singles [Tenis]",
-    "player_1": "Alice Tubello",
-    "player_2": "Sara Sorribes Tormo",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/318q6jf7v36ro9j.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/1l4rjwfzjyom7vx.png",
-    "jadwal_event": "2026-12-17 23:40+07",
-    "jadwal_stop": "2026-12-18 02:10+07",
-    "deskripsi": "Saksikan pertandingan Alice Tubello vs Sara Sorribes Tormo live di YKN TV",
-    "deskripsi_en": "Watch Alice Tubello vs Sara Sorribes Tormo live on YKN TV",
-    "id_event": "xoilac-tennis-zp5rz3fdvzl1m82",
-    "xoilac_slug": "alice-tubello-vs-sara-sorribes-tormo-luc-2200-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/alice-tubello-vs-sara-sorribes-tormo-luc-2200-ngay-17-12-2026/",
-    "sport_type": "tennis",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-tennis-vjxm85f7djo1m6o",
-    "nama_channel": "xoilac-tennis-vjxm85f7djo1m6o",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "ATP Challenger La Paz 2, Bolivia Men Singles [Tenis]",
-    "player_1": "Alex Hernandez",
-    "player_2": "Juan Sebastian Osorio",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/dj2ry1fgdder1zp.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/vjxm85f98nym6od.png",
-    "jadwal_event": "2026-12-18 00:10+07",
-    "jadwal_stop": "2026-12-18 02:40+07",
-    "deskripsi": "Saksikan pertandingan Alex Hernandez vs Juan Sebastian Osorio live di YKN TV",
-    "deskripsi_en": "Watch Alex Hernandez vs Juan Sebastian Osorio live on YKN TV",
-    "id_event": "xoilac-tennis-vjxm85f7djo1m6o",
-    "xoilac_slug": "alex-hernandez-vs-juan-sebastian-osorio-luc-0010-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/alex-hernandez-vs-juan-sebastian-osorio-luc-0010-ngay-18-12-2026/",
-    "sport_type": "tennis",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
     "id_iptv": "xoilac-tennis-y39mpyfegjn9moj",
     "nama_channel": "xoilac-tennis-y39mpyfegjn9moj",
     "url_iptv": "",
@@ -27297,8 +26253,8 @@
     "player_2": "Andrey Chepelev/Keshav Chopra",
     "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/l5erg1f3361r8k0.png",
     "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/dj2ry1fk264yr1z.png",
-    "jadwal_event": "2026-12-18 02:00+07",
-    "jadwal_stop": "2026-12-18 04:30+07",
+    "jadwal_event": "2026-12-18 03:30+07",
+    "jadwal_stop": "2026-12-18 06:00+07",
     "deskripsi": "Saksikan pertandingan Boris Arias/Federico Zeballos vs Andrey Chepelev/Keshav Chopra live di YKN TV",
     "deskripsi_en": "Watch Boris Arias/Federico Zeballos vs Andrey Chepelev/Keshav Chopra live on YKN TV",
     "id_event": "xoilac-tennis-y39mpyfegjn9moj",
@@ -27322,38 +26278,13 @@
     "player_2": "Anders Matta/Andres Urrea",
     "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/8yomojf7zlxvq0j.png",
     "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/6ypq3pf01yelrd7.png",
-    "jadwal_event": "2026-12-18 03:10+07",
-    "jadwal_stop": "2026-12-18 05:40+07",
+    "jadwal_event": "2026-12-18 03:50+07",
+    "jadwal_stop": "2026-12-18 06:20+07",
     "deskripsi": "Saksikan pertandingan Ryan Dickerson/Juan Sebastian Osorio vs Anders Matta/Andres Urrea live di YKN TV",
     "deskripsi_en": "Watch Ryan Dickerson/Juan Sebastian Osorio vs Anders Matta/Andres Urrea live on YKN TV",
     "id_event": "xoilac-tennis-1l4rjwfdoz01m7v",
     "xoilac_slug": "ryan-dickerson-juan-sebastian-osorio-vs-anders-matta-andres-urrea-luc-0310-ngay-18-12-2026",
     "xoilac_url": "https://fameandpartners.com/truc-tiep/ryan-dickerson-juan-sebastian-osorio-vs-anders-matta-andres-urrea-luc-0310-ngay-18-12-2026/",
-    "sport_type": "tennis",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-tennis-k82re9fjpy48mep",
-    "nama_channel": "xoilac-tennis-k82re9fjpy48mep",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "ATP Challenger La Paz 2, Bolivia Men Doubles [Tenis]",
-    "player_1": "Juan Sebastian Gomez/Brandon Perez",
-    "player_2": "Luciano Emanuel Ambrogi/Adhithya Ganesan",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/vjxm85f4xd39m6o.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/jw2r0jflp308mz8.png",
-    "jadwal_event": "2026-12-18 03:10+07",
-    "jadwal_stop": "2026-12-18 05:40+07",
-    "deskripsi": "Saksikan pertandingan Juan Sebastian Gomez/Brandon Perez vs Luciano Emanuel Ambrogi/Adhithya Ganesan live di YKN TV",
-    "deskripsi_en": "Watch Juan Sebastian Gomez/Brandon Perez vs Luciano Emanuel Ambrogi/Adhithya Ganesan live on YKN TV",
-    "id_event": "xoilac-tennis-k82re9fjpy48mep",
-    "xoilac_slug": "juan-sebastian-gomez-brandon-perez-vs-luciano-emanuel-ambrogi-adhithya-ganesan-luc-0310-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/juan-sebastian-gomez-brandon-perez-vs-luciano-emanuel-ambrogi-adhithya-ganesan-luc-0310-ngay-18-12-2026/",
     "sport_type": "tennis",
     "home_scores": null,
     "away_scores": null,
@@ -27387,151 +26318,24 @@
     "streams_all": []
   },
   {
-    "id_iptv": "xoilac-volleyball-4wyrn3h525n6m86",
-    "nama_channel": "xoilac-volleyball-4wyrn3h525n6m86",
+    "id_iptv": "xoilac-tennis-k82re9fjpy48mep",
+    "nama_channel": "xoilac-tennis-k82re9fjpy48mep",
     "url_iptv": "",
     "url_license": "",
     "jenis": "xoilac",
-    "nama_event": "Prime Volleyball [Bola Voli]",
-    "player_1": "Kolkata Thunder Bolts",
-    "player_2": "Hyderabad Black Hawks",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/318q67h193yro9j.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/965mkdhwj00r1ge.png",
-    "jadwal_event": "2026-12-17 20:00+07",
-    "jadwal_stop": "2026-12-17 22:30+07",
-    "deskripsi": "Saksikan pertandingan Kolkata Thunder Bolts vs Hyderabad Black Hawks live di YKN TV",
-    "deskripsi_en": "Watch Kolkata Thunder Bolts vs Hyderabad Black Hawks live on YKN TV",
-    "id_event": "xoilac-volleyball-4wyrn3h525n6m86",
-    "xoilac_slug": "kolkata-thunder-bolts-vs-hyderabad-black-hawks-luc-2000-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/kolkata-thunder-bolts-vs-hyderabad-black-hawks-luc-2000-ngay-17-12-2026/",
-    "sport_type": "volleyball",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 0,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-volleyball-3glrwjhg612oqdy",
-    "nama_channel": "xoilac-volleyball-3glrwjhg612oqdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel80",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Club World Championship [Bola Voli]",
-    "player_1": "Ziraat Bankasi",
-    "player_2": "Sirjan",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/j1l4rjdh7e8r7vx.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/v2y8m4whoneql07.png",
-    "jadwal_event": "2026-12-17 22:00+07",
-    "jadwal_stop": "2026-12-18 00:30+07",
-    "deskripsi": "Saksikan pertandingan Ziraat Bankasi vs Sirjan live di YKN TV",
-    "deskripsi_en": "Watch Ziraat Bankasi vs Sirjan live on YKN TV",
-    "id_event": "xoilac-volleyball-3glrwjhg612oqdy",
-    "xoilac_slug": "ziraat-bankasi-vs-sirjan-luc-2200-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/ziraat-bankasi-vs-sirjan-luc-2200-ngay-17-12-2026/",
-    "sport_type": "volleyball",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 434,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel80"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-volleyball-23xmvzhlvwxxqg8",
-    "nama_channel": "xoilac-volleyball-23xmvzhlvwxxqg8",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Superleague Women [Bola Voli]",
-    "player_1": "Nữ St. Petersburg",
-    "player_2": "Nữ Tulitsa ",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/8yomoxh7keopm0j.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l965mkdhdxor1ge.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Nữ St. Petersburg vs Nữ Tulitsa  live di YKN TV",
-    "deskripsi_en": "Watch Nữ St. Petersburg vs Nữ Tulitsa  live on YKN TV",
-    "id_event": "xoilac-volleyball-23xmvzhlvwxxqg8",
-    "xoilac_slug": "nu-st-petersburg-vs-nu-tulitsa-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/nu-st-petersburg-vs-nu-tulitsa-luc-2300-ngay-17-12-2026/",
-    "sport_type": "volleyball",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-volleyball-y0or58hwx6n5rwz",
-    "nama_channel": "xoilac-volleyball-y0or58hwx6n5rwz",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "CEV Champions League Women [Bola Voli]",
-    "player_1": "Nữ Vakifbank",
-    "player_2": "Nữ Opole",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/yl5ergdhx01r8k0.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/p3glrwjh2gkqdyj.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan Nữ Vakifbank vs Nữ Opole live di YKN TV",
-    "deskripsi_en": "Watch Nữ Vakifbank vs Nữ Opole live on YKN TV",
-    "id_event": "xoilac-volleyball-y0or58hwx6n5rwz",
-    "xoilac_slug": "nu-vakifbank-vs-nu-opole-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/nu-vakifbank-vs-nu-opole-luc-2300-ngay-17-12-2026/",
-    "sport_type": "volleyball",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-volleyball-3glrwjhgk677qdy",
-    "nama_channel": "xoilac-volleyball-3glrwjhgk677qdy",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "CEV Champions League Women [Bola Voli]",
-    "player_1": "Nữ Eczacibasi",
-    "player_2": "Nữ Scandicci",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/9k82redhpkdqepz.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/l965mkdhd48r1ge.png",
-    "jadwal_event": "2026-12-18 00:00+07",
-    "jadwal_stop": "2026-12-18 02:30+07",
-    "deskripsi": "Saksikan pertandingan Nữ Eczacibasi vs Nữ Scandicci live di YKN TV",
-    "deskripsi_en": "Watch Nữ Eczacibasi vs Nữ Scandicci live on YKN TV",
-    "id_event": "xoilac-volleyball-3glrwjhgk677qdy",
-    "xoilac_slug": "nu-eczacibasi-vs-nu-scandicci-luc-0000-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/nu-eczacibasi-vs-nu-scandicci-luc-0000-ngay-18-12-2026/",
-    "sport_type": "volleyball",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-volleyball-8yomoxh6o4dxm0j",
-    "nama_channel": "xoilac-volleyball-8yomoxh6o4dxm0j",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Slovakia Cup [Bola Voli]",
-    "player_1": "VKP Bratislava",
-    "player_2": "Myjava",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/d23xmvzh1v9qg8n.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/gy0or58hyx0rwzv.png",
-    "jadwal_event": "2026-12-18 01:00+07",
-    "jadwal_stop": "2026-12-18 03:30+07",
-    "deskripsi": "Saksikan pertandingan VKP Bratislava vs Myjava live di YKN TV",
-    "deskripsi_en": "Watch VKP Bratislava vs Myjava live on YKN TV",
-    "id_event": "xoilac-volleyball-8yomoxh6o4dxm0j",
-    "xoilac_slug": "vkp-bratislava-vs-myjava-luc-0100-ngay-18-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/vkp-bratislava-vs-myjava-luc-0100-ngay-18-12-2026/",
-    "sport_type": "volleyball",
+    "nama_event": "ATP Challenger La Paz 2, Bolivia Men Doubles [Tenis]",
+    "player_1": "Juan Sebastian Gomez/Brandon Perez",
+    "player_2": "Luciano Emanuel Ambrogi/Adhithya Ganesan",
+    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/vjxm85f4xd39m6o.png",
+    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/jw2r0jflp308mz8.png",
+    "jadwal_event": "2026-12-18 04:40+07",
+    "jadwal_stop": "2026-12-18 07:10+07",
+    "deskripsi": "Saksikan pertandingan Juan Sebastian Gomez/Brandon Perez vs Luciano Emanuel Ambrogi/Adhithya Ganesan live di YKN TV",
+    "deskripsi_en": "Watch Juan Sebastian Gomez/Brandon Perez vs Luciano Emanuel Ambrogi/Adhithya Ganesan live on YKN TV",
+    "id_event": "xoilac-tennis-k82re9fjpy48mep",
+    "xoilac_slug": "juan-sebastian-gomez-brandon-perez-vs-luciano-emanuel-ambrogi-adhithya-ganesan-luc-0310-ngay-18-12-2026",
+    "xoilac_url": "https://fameandpartners.com/truc-tiep/juan-sebastian-gomez-brandon-perez-vs-luciano-emanuel-ambrogi-adhithya-ganesan-luc-0310-ngay-18-12-2026/",
+    "sport_type": "tennis",
     "home_scores": null,
     "away_scores": null,
     "status_id": 1,
@@ -27559,7 +26363,7 @@
     "sport_type": "volleyball",
     "home_scores": null,
     "away_scores": null,
-    "status_id": 1,
+    "status_id": 434,
     "is_hot": 0,
     "streams_all": []
   },
@@ -27639,58 +26443,6 @@
     "streams_all": []
   },
   {
-    "id_iptv": "xoilac-esports-pxwrx8ghk572qyk",
-    "nama_channel": "xoilac-esports-pxwrx8ghk572qyk",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel70",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "ESL Challenger League Season 52 Europe Finals [Esports]",
-    "player_1": "Fnatic",
-    "player_2": "magic",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/y0or596u451mwzv.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/23xmvx7f30k5rg8.png",
-    "jadwal_event": "2026-12-17 21:00+07",
-    "jadwal_stop": "2026-12-17 23:30+07",
-    "deskripsi": "Saksikan pertandingan Fnatic vs magic live di YKN TV",
-    "deskripsi_en": "Watch Fnatic vs magic live on YKN TV",
-    "id_event": "xoilac-esports-pxwrx8ghk572qyk",
-    "xoilac_slug": "fnatic-vs-magic-luc-2100-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/fnatic-vs-magic-luc-2100-ngay-17-12-2026/",
-    "sport_type": "esports",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 2,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel70"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-esports-dn1m1e6hw2k5qoe",
-    "nama_channel": "xoilac-esports-dn1m1e6hw2k5qoe",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "Digital Crusade DraculaN Season 8 [Esports]",
-    "player_1": "HOTU",
-    "player_2": "PURE",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/965mk65fx0yq1ge.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/y39mp8zh3zkdqoj.png",
-    "jadwal_event": "2026-12-17 23:00+07",
-    "jadwal_stop": "2026-12-18 01:30+07",
-    "deskripsi": "Saksikan pertandingan HOTU vs PURE live di YKN TV",
-    "deskripsi_en": "Watch HOTU vs PURE live on YKN TV",
-    "id_event": "xoilac-esports-dn1m1e6hw2k5qoe",
-    "xoilac_slug": "hotu-vs-pure-luc-2230-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/hotu-vs-pure-luc-2230-ngay-17-12-2026/",
-    "sport_type": "esports",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
     "id_iptv": "xoilac-esports-4wyrnxzfkx0gm86",
     "nama_channel": "xoilac-esports-4wyrnxzfkx0gm86",
     "url_iptv": "",
@@ -27701,8 +26453,8 @@
     "player_2": "BBL",
     "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/zp5rz5vi1pgr82w.png",
     "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/zp5rz5vij3v2r82.png",
-    "jadwal_event": "2026-12-18 02:00+07",
-    "jadwal_stop": "2026-12-18 04:30+07",
+    "jadwal_event": "2026-12-18 02:20+07",
+    "jadwal_stop": "2026-12-18 04:50+07",
     "deskripsi": "Saksikan pertandingan HEROIC vs BBL live di YKN TV",
     "deskripsi_en": "Watch HEROIC vs BBL live on YKN TV",
     "id_event": "xoilac-esports-4wyrnxzfkx0gm86",
@@ -27711,7 +26463,7 @@
     "sport_type": "esports",
     "home_scores": null,
     "away_scores": null,
-    "status_id": 1,
+    "status_id": 2,
     "is_hot": 0,
     "streams_all": []
   },
@@ -27733,58 +26485,6 @@
     "id_event": "xoilac-esports-3glrww5fv7o0rdy",
     "xoilac_slug": "barca-vs-imperial-luc-0500-ngay-18-12-2026",
     "xoilac_url": "https://fameandpartners.com/truc-tiep/barca-vs-imperial-luc-0500-ngay-18-12-2026/",
-    "sport_type": "esports",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-esports-18q6g2ugvpo9ro9",
-    "nama_channel": "xoilac-esports-18q6g2ugvpo9ro9",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel73",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "EPL Masters IV [Esports]",
-    "player_1": "Zero Tenacity",
-    "player_2": "CyberHero",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/1l4rjekt6g02m7v.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/pxwrx8otgwdwqyk.png",
-    "jadwal_event": "2026-12-17 20:02+07",
-    "jadwal_stop": "2026-12-17 22:32+07",
-    "deskripsi": "Saksikan pertandingan Zero Tenacity vs CyberHero live di YKN TV",
-    "deskripsi_en": "Watch Zero Tenacity vs CyberHero live on YKN TV",
-    "id_event": "xoilac-esports-18q6g2ugvpo9ro9",
-    "xoilac_slug": "zero-tenacity-vs-cyberhero-luc-2000-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/zero-tenacity-vs-cyberhero-luc-2000-ngay-17-12-2026/",
-    "sport_type": "esports",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 2,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel73"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-esports-n1m1ept0nz46qoe",
-    "nama_channel": "xoilac-esports-n1m1ept0nz46qoe",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "EPL Masters IV [Esports]",
-    "player_1": "L1GA TEAM",
-    "player_2": "Zero Tenacity",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/dj2ryy2ik75gr1z.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/1l4rjekt6g02m7v.png",
-    "jadwal_event": "2026-12-17 23:20+07",
-    "jadwal_stop": "2026-12-18 01:50+07",
-    "deskripsi": "Saksikan pertandingan L1GA TEAM vs Zero Tenacity live di YKN TV",
-    "deskripsi_en": "Watch L1GA TEAM vs Zero Tenacity live on YKN TV",
-    "id_event": "xoilac-esports-n1m1ept0nz46qoe",
-    "xoilac_slug": "l1ga-team-vs-zero-tenacity-luc-2300-ngay-17-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/l1ga-team-vs-zero-tenacity-luc-2300-ngay-17-12-2026/",
     "sport_type": "esports",
     "home_scores": null,
     "away_scores": null,
