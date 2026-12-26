@@ -1,48 +1,5 @@
 [
   {
-    "id_iptv": "xoilac-football-k82rekh29dw8rep",
-    "nama_channel": "xoilac-football-k82rekh29dw8rep",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Mauritania Ligue 1 [Sepak Bola]",
-    "player_1": "ASC Gendrim",
-    "player_2": "Nouakchott King ",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/965mkyhnlk8r1ge.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/dj2ryohjlp1q1zp.png",
-    "jadwal_event": "2026-12-26 02:50+07",
-    "jadwal_stop": "2026-12-26 05:20+07",
-    "deskripsi": "Saksikan pertandingan ASC Gendrim vs Nouakchott King  live di YKN TV",
-    "deskripsi_en": "Watch ASC Gendrim vs Nouakchott King  live on YKN TV",
-    "id_event": "xoilac-football-k82rekh29dw8rep",
-    "xoilac_slug": "asc-gendrim-vs-nouakchott-king-luc-0250-ngay-26-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/asc-gendrim-vs-nouakchott-king-luc-0250-ngay-26-12-2026/",
-    "sport_type": "football",
-    "home_scores": [
-      1,
-      1,
-      0,
-      1,
-      2,
-      0,
-      0
-    ],
-    "away_scores": [
-      1,
-      0,
-      0,
-      1,
-      3,
-      0,
-      0
-    ],
-    "status_id": 4,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13"
-    ]
-  },
-  {
     "id_iptv": "xoilac-football-3glrw7h4jwodqdy",
     "nama_channel": "xoilac-football-3glrw7h4jwodqdy",
     "url_iptv": "",
@@ -12154,88 +12111,11 @@
     "streams_all": []
   },
   {
-    "id_iptv": "xoilac-basketball-3glrwyt386wdqdy",
-    "nama_channel": "xoilac-basketball-3glrwyt386wdqdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "NBA [Bola Basket]",
-    "player_1": "Boston Celtics",
-    "player_2": "Miami Heat",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/p3glrwyten8qdyj.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/8y39mp4t8dkmojx.png",
-    "jadwal_event": "2026-12-26 02:30+07",
-    "jadwal_stop": "2026-12-26 05:00+07",
-    "deskripsi": "Saksikan pertandingan Boston Celtics vs Miami Heat live di YKN TV",
-    "deskripsi_en": "Watch Boston Celtics vs Miami Heat live on YKN TV",
-    "id_event": "xoilac-basketball-3glrwyt386wdqdy",
-    "xoilac_slug": "boston-celtics-vs-miami-heat-luc-0230-ngay-26-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/boston-celtics-vs-miami-heat-luc-0230-ngay-26-12-2026/",
-    "sport_type": "basketball",
-    "home_scores": [
-      33,
-      27,
-      29,
-      0,
-      0
-    ],
-    "away_scores": [
-      24,
-      17,
-      5,
-      0,
-      0
-    ],
-    "status_id": 6,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31",
-      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-31"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-basketball-pxwrx5tx4eg6qyk",
-    "nama_channel": "xoilac-basketball-pxwrx5tx4eg6qyk",
-    "url_iptv": "",
-    "url_license": "",
-    "jenis": "xoilac",
-    "nama_event": "NBA [Bola Basket]",
-    "player_1": "Los Angeles Lakers",
-    "player_2": "Philadelphia 76ers",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/9vjxm8xtokzq6od.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/yl5ergytj4wr8k0.png",
-    "jadwal_event": "2026-12-26 05:00+07",
-    "jadwal_stop": "2026-12-26 07:30+07",
-    "deskripsi": "Saksikan pertandingan Los Angeles Lakers vs Philadelphia 76ers live di YKN TV",
-    "deskripsi_en": "Watch Los Angeles Lakers vs Philadelphia 76ers live on YKN TV",
-    "id_event": "xoilac-basketball-pxwrx5tx4eg6qyk",
-    "xoilac_slug": "los-angeles-lakers-vs-philadelphia-76ers-luc-0500-ngay-26-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/los-angeles-lakers-vs-philadelphia-76ers-luc-0500-ngay-26-12-2026/",
-    "sport_type": "basketball",
-    "home_scores": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "away_scores": [
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "status_id": 1,
-    "is_hot": 0,
-    "streams_all": []
-  },
-  {
     "id_iptv": "xoilac-basketball-6ypq3kt79e0jmd7",
     "nama_channel": "xoilac-basketball-6ypq3kt79e0jmd7",
-    "url_iptv": "",
+    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29",
     "url_license": "",
-    "jenis": "xoilac",
+    "jenis": "iframe",
     "nama_event": "NBA [Bola Basket]",
     "player_1": "Minnesota Timberwolves",
     "player_2": "Oklahoma City Thunder",
@@ -12250,22 +12130,25 @@
     "xoilac_url": "https://fameandpartners.com/truc-tiep/minnesota-timberwolves-vs-oklahoma-city-thunder-luc-0800-ngay-26-12-2026/",
     "sport_type": "basketball",
     "home_scores": [
-      0,
+      33,
       0,
       0,
       0,
       0
     ],
     "away_scores": [
-      0,
+      26,
       0,
       0,
       0,
       0
     ],
-    "status_id": 1,
+    "status_id": 3,
     "is_hot": 0,
-    "streams_all": []
+    "streams_all": [
+      "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29",
+      "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29"
+    ]
   },
   {
     "id_iptv": "xoilac-basketball-dj2ry7teo4k0r1z",
@@ -17376,9 +17259,9 @@
   {
     "id_iptv": "xoilac-tennis-8yomojf6p1ezq0j",
     "nama_channel": "xoilac-tennis-8yomojf6p1ezq0j",
-    "url_iptv": "",
+    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50",
     "url_license": "",
-    "jenis": "xoilac",
+    "jenis": "iframe",
     "nama_event": "UTR Pro Match Series Men Singles [Tenis]",
     "player_1": "Kotaro Mochizuki",
     "player_2": "Aryan Jit Singh",
@@ -17394,9 +17277,11 @@
     "sport_type": "tennis",
     "home_scores": null,
     "away_scores": null,
-    "status_id": 1,
+    "status_id": 52,
     "is_hot": 0,
-    "streams_all": []
+    "streams_all": [
+      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50"
+    ]
   },
   {
     "id_iptv": "xoilac-tennis-n54ql4fw0n5nrvy",
@@ -17797,60 +17682,6 @@
     "status_id": 1,
     "is_hot": 0,
     "streams_all": []
-  },
-  {
-    "id_iptv": "xoilac-esports-glrwwgipjeedrdy",
-    "nama_channel": "xoilac-esports-glrwwgipjeedrdy",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel73",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "EPL Masters IV [Esports]",
-    "player_1": "Froglings",
-    "player_2": "CyberHero",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/23xmvxdi3jokrg8.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/pxwrx8otgwdwqyk.png",
-    "jadwal_event": "2026-12-26 02:03+07",
-    "jadwal_stop": "2026-12-26 04:33+07",
-    "deskripsi": "Saksikan pertandingan Froglings vs CyberHero live di YKN TV",
-    "deskripsi_en": "Watch Froglings vs CyberHero live on YKN TV",
-    "id_event": "xoilac-esports-glrwwgipjeedrdy",
-    "xoilac_slug": "froglings-vs-cyberhero-luc-2000-ngay-25-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/froglings-vs-cyberhero-luc-2000-ngay-25-12-2026/",
-    "sport_type": "esports",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 2,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel73"
-    ]
-  },
-  {
-    "id_iptv": "xoilac-esports-p5rz51cwz90jr82",
-    "nama_channel": "xoilac-esports-p5rz51cwz90jr82",
-    "url_iptv": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel76",
-    "url_license": "",
-    "jenis": "iframe",
-    "nama_event": "Winline Star Series Season 5 [Esports]",
-    "player_1": "Team Stariy Bog",
-    "player_2": "Team Rostikfacekid",
-    "logo_1": "https://imgts.sportpulseapiz.com/images/football/teams/zp5rz51cjo37r82.png",
-    "logo_2": "https://imgts.sportpulseapiz.com/images/football/teams/x7lm792hkvjlr2w.png",
-    "jadwal_event": "2026-12-26 02:26+07",
-    "jadwal_stop": "2026-12-26 04:56+07",
-    "deskripsi": "Saksikan pertandingan Team Stariy Bog vs Team Rostikfacekid live di YKN TV",
-    "deskripsi_en": "Watch Team Stariy Bog vs Team Rostikfacekid live on YKN TV",
-    "id_event": "xoilac-esports-p5rz51cwz90jr82",
-    "xoilac_slug": "team-stariy-bog-vs-team-rostikfacekid-luc-0200-ngay-26-12-2026",
-    "xoilac_url": "https://fameandpartners.com/truc-tiep/team-stariy-bog-vs-team-rostikfacekid-luc-0200-ngay-26-12-2026/",
-    "sport_type": "esports",
-    "home_scores": null,
-    "away_scores": null,
-    "status_id": 2,
-    "is_hot": 0,
-    "streams_all": [
-      "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel76"
-    ]
   },
   {
     "id_iptv": "xoilac-esports-yomowki42jp7r0j",
